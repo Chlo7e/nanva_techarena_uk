@@ -14,7 +14,7 @@ The design uses JiuwenSwarm 0.2.4b3 in single-agent mode (`"mode": "agent"`). Th
 
 | Skill | When used | Main information | Decision contribution |
 | --- | --- | --- | --- |
-| `review-and-learn` | New action feedback, settlement, warnings, or assessment results | Previous predictions, state changes, logs, and current-run history | Revised effect estimates, confidence, unresolved consequences, and implications for the next decision |
+| `review-and-learn` | Meaningful feedback, significant warnings/deterioration, material prediction errors, assessments, or decision-relevant uncertainty | Previous predictions, state changes, logs, and current-run history | Revised effect estimates, confidence, unresolved consequences, and implications for the next decision |
 | `manage-risk-and-energy` | Before story choices and quarterly actions; after warning or deterioration | Current state, risk trends, available choices, Energy budget, learning notes, and growth priority | Ranked urgent threats, an appropriate intervention, a story response, or an Energy allocation |
 | `plan-growth-and-promotion` | Quarterly main-action phase and after assessment feedback | Current level, time at level, remaining months, sustained trends, assessment outcomes, and risk summary | A main action and a next-period growth priority, including evidence that would justify revising it |
 
@@ -24,18 +24,18 @@ This division separates learning, immediate decisions, and longer-term planning 
 
 The agent uses the public handbook and the official interface: `new_game`, `observe`, `take_action`, `check_latest_logs`, and `show_employee_handbook`. The official log resource may also be used where supported. A session is started when required by the run workflow; the evaluated agent does not restart to replace an unfavourable outcome.
 
-1. Obtain the current state, event, and available choices. Read relevant recent logs only when needed to understand missing or delayed feedback.
-2. Review new evidence once. Compare predictions with results and update provisional hypotheses. Keep unexplained outcomes distinct from decision errors.
+1. Reuse a current observation of state, event, and available choices when sufficient for the decision; otherwise use `observe`. Read official logs only for missing decision-relevant feedback or clarification.
+2. Review decision-relevant evidence and inferences when the review conditions apply, without a full review after every minor action. Compare predictions with results and update provisional hypotheses. Keep unexplained outcomes distinct from decision errors.
 3. Assess urgent risks using severity, deterioration, duration, warnings, and the next realistic intervention opportunity. Risk mitigation overrides growth when necessary.
-4. Select the action appropriate to the phase. Monthly choices compare immediate benefits and supported delayed consequences. Quarterly Energy first addresses urgent threats, then generally supports growth. The main action targets the most plausible promotion bottleneck when evidence supports one; otherwise it is chosen for broader long-term value.
-5. Record a concise rationale and important prediction in the action note. Use subsequent feedback to update the shared learning summary.
+4. Select the action appropriate to the phase. Monthly choices compare immediate benefits and supported delayed consequences. Quarterly Energy uses published costs and the observed remaining balance, first addressing urgent threats and then generally supporting growth. The main action targets the most plausible promotion bottleneck when evidence supports one; otherwise it is chosen for broader long-term value.
+5. Record a concise rationale and important prediction in the action note. Use subsequent decision-relevant feedback to update the shared learning summary.
 6. After assessment, reconsider the next-period priority. A missed promotion alone does not justify abandoning a still-supported strategy. After promotion, reassess requirements at the new level.
 
-The shared notes contain only decision-relevant hypotheses, supporting or conflicting evidence, confidence, unresolved effects, and the current priority. Related later feedback reopens pending questions; resolved items that no longer matter are removed. Notes do not replace the official state or establish hidden facts.
+The shared notes contain only decision-relevant hypotheses, supporting or conflicting evidence, confidence, unresolved effects, and the current priority. Related later feedback reopens pending questions; resolved items that no longer matter are removed. Notes do not replace the official state or establish hidden facts. Published rules remain distinct from direct observations and provisional causal hypotheses; no inferred hidden threshold or formula is treated as a known rule, and estimates are rebuilt from official feedback in each run. These distinctions guide reasoning rather than mandatory labels or numerical confidence scores. Notes rely only on available context and official action notes/session logs; persistence is not assumed.
 
 ## Learning and risk trade-offs
 
-The agent checks whether repeated actions have consistent, diminishing, delayed, or state-dependent effects. It accounts for intervening events, other actions, settlement, and visible bounds before attributing a change to an action. Weak evidence produces qualitative estimates or ranges rather than invented precision.
+The agent checks whether repeated actions have consistent, diminishing, delayed, or state-dependent effects. It accounts for intervening events, other actions, settlement, and visible bounds before attributing a change to an action. Reliability is assessed for each claim and decision, without a fixed observation count. Uncertainty is expressed through qualitative estimates or supported ranges rather than invented precision. A baseline using published effect directions, current official state and choices, warnings, deterioration, and recovery opportunities remains available without historical learning.
 
 Performance and promotion are analysed separately. Skill, Network, and Output are relevant public indicators, but the agent does not assume that they are the only factors or that their weights are fixed and linear. A successful or unsuccessful assessment cannot reveal an exact formula by itself.
 
