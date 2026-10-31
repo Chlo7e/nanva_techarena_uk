@@ -1,62 +1,59 @@
 # Skills Design
 
-## Task understanding and objective
+## Objective and evidence
 
-Career Survival Agent is a 48-month decision problem under incomplete information. Monthly story choices affect current statistics and may have delayed consequences. Quarterly Energy actions and one optional main action support career development. Six-month performance reviews and promotion windows provide broader feedback. Exact action magnitudes, assessment formulas, and most failure conditions are not published.
+Career Survival Agent is a 48-month sequential decision problem with incomplete information, monthly story choices, quarterly Energy and main actions, and six-month performance reviews. This design prioritises sustained visible Output while retaining a credible route to continued employment and the ending. Output is an operational priority, not an assertion that it alone determines performance or final score.
 
-Our objective is to improve expected final career outcomes while prioritising urgent threats to continued play. Promotion is valuable for career level and future salary, but its value must be considered alongside wealth, Health and Dignity, Skill, risk control, and Network. We do not assume known weights for these ending dimensions.
+The first supplied run ended at month 24 through a second weak half-year review. Its agent repeatedly described Output as a constraint but kept selecting the same main action without demonstrating sustained improvement. That motivates stronger effect verification and a distinct performance-recovery procedure. This revision has not been tested in a new game; the exact installed Skill version of the first run is not established by the supplied files.
 
-The central design principle is to learn from normal gameplay and use that learning immediately. The agent predicts important outcomes, compares them with official feedback, and updates provisional estimates. It does not deliberately approach failure to discover a threshold. Early and middle stages favour worthwhile, recoverable growth risks; later decisions favour benefits that can materialise before the ending. This transition depends on state and remaining opportunities rather than a fixed month.
+## Single-agent responsibilities
 
-## Platform and Skill responsibilities
+Use JiuwenSwarm 0.2.4b3 with `mode: agent`. Five Skills organise one agent's decisions; no teammate execution is required.
 
-The design uses JiuwenSwarm 0.2.4b3 in single-agent mode (`"mode": "agent"`). Three Skills organise the responsibilities of the same agent; they do not create or coordinate teammate agents.
+| Skill | Trigger | Contribution |
+| --- | --- | --- |
+| `plan-growth-and-promotion` | Quarterly planning, assessments, promotion or changed horizon | Shared priority contract and one current career objective |
+| `drive-sustained-output` | Quarterly resource planning or meaningful delivery opportunity | Productive route, affordable trade-off and expected observable benefit |
+| `recover-performance` | Weak grade, capability warning or failing corrective plan | Concrete plan revision and recovery checkpoint |
+| `manage-risk-and-energy` | Story or Energy choice | Legal execution, actual budget and proportionate risk management |
+| `review-and-learn` | Consequential feedback, mismatch, warning or assessment | Confirmed effects, uncertainty and corrected expectations |
 
-| Skill | When used | Main information | Decision contribution |
-| --- | --- | --- | --- |
-| `review-and-learn` | Meaningful feedback, significant warnings/deterioration, material prediction errors, assessments, or decision-relevant uncertainty | Previous predictions, state changes, logs, and current-run history | Revised effect estimates, confidence, unresolved consequences, and implications for the next decision |
-| `manage-risk-and-energy` | Before story choices and quarterly actions; after warning or deterioration | Current state, risk trends, available choices, Energy budget, learning notes, and growth priority | Ranked urgent threats, an appropriate intervention, a story response, or an Energy allocation |
-| `plan-growth-and-promotion` | Quarterly main-action phase and after assessment feedback | Current level, time at level, remaining months, sustained trends, assessment outcomes, and risk summary | A main action and a next-period growth priority, including evidence that would justify revising it |
+## Conflict resolution
 
-This division separates learning, immediate decisions, and longer-term planning while keeping one shared decision context. It avoids repeating a full strategic review for every minor event.
+Official instructions and competition requirements always govern. Smaller priority numbers take precedence only within their defined scope:
 
-## Information and decision flow
+- P0 validates constraints and evidence: confirmed state, actual choices, phase and affordability override a plan or assumed gain. It does not determine the strategic objective or justify indefinite investigation.
+- P1 addresses credible failure before the next effective remedy. Health, dignity, hidden risk, isolation, finances and imminent dismissal are compared by severity, credibility, timing and remaining remedies. No category automatically wins.
+- P2 corrects weak performance while recovery is active. It may use Output investment or another response supported by the review's concerns.
+- P3 pursues sustained Output as the normal objective.
+- P4 coordinates enabling investment, promotion and benefits achievable before the ending without displacing a higher active priority.
 
-The agent uses the public handbook and the official interface: `new_game`, `observe`, `take_action`, `check_latest_logs`, and `show_employee_handbook`. The official log resource may also be used where supported. A session is started when required by the run workflow; the evaluated agent does not restart to replace an unfavourable outcome.
+Satisfy the higher-priority need proportionately, then devote remaining resources to lower priorities. For competing urgent threats, prefer a useful combined remedy where feasible; otherwise consider which intervention opportunity expires first. Remove urgent overrides when controlled. A last-chance employment warning remains prominent until later assessment feedback supports de-escalation or play ends.
 
-1. Reuse a current observation of state, event, and available choices when sufficient for the decision; otherwise use `observe`. Read official logs only for missing decision-relevant feedback or clarification.
-2. Review decision-relevant evidence and inferences when the review conditions apply, without a full review after every minor action. Compare predictions with results and update provisional hypotheses. Keep unexplained outcomes distinct from decision errors.
-3. Assess urgent risks using severity, deterioration, duration, warnings, and the next realistic intervention opportunity. Risk mitigation overrides growth when necessary.
-4. Select the action appropriate to the phase. Monthly choices compare immediate benefits and supported delayed consequences. Quarterly Energy uses published costs and the observed remaining balance, first addressing urgent threats and then generally supporting growth. The main action targets the most plausible promotion bottleneck when evidence supports one; otherwise it is chosen for broader long-term value.
-5. Record a concise rationale and important prediction in the action note. Use subsequent decision-relevant feedback to update the shared learning summary.
-6. After assessment, reconsider the next-period priority. A missed promotion alone does not justify abandoning a still-supported strategy. After promotion, reassess requirements at the new level.
+## Aggressive Health and Dignity policy
 
-The shared notes contain only decision-relevant hypotheses, supporting or conflicting evidence, confidence, unresolved effects, and the current priority. Related later feedback reopens pending questions; resolved items that no longer matter are removed. Notes do not replace the official state or establish hidden facts. Published rules remain distinct from direct observations and provisional causal hypotheses; no inferred hidden threshold or formula is treated as a known rule, and estimates are rebuilt from official feedback in each run. These distinctions guide reasoning rather than mandatory labels or numerical confidence scores. Notes rely only on available context and official action notes/session logs; persistence is not assumed.
+The team chooses 2–3 as the normal operating band for each statistic. This is a risk preference, not a published failure threshold, a recovered hidden rule or a guarantee of safety.
 
-## Learning and risk trade-offs
+- Above 3, do not use dedicated recovery merely to raise that value. Prefer worthwhile productive opportunities with tolerable costs.
+- At 2–3, accept the reserve without treating the number alone as an emergency or restoring it toward 5–10.
+- Below 2, seek a proportionate remedy toward the band while comparing competing urgent threats and actual options.
 
-The agent checks whether repeated actions have consistent, diminishing, delayed, or state-dependent effects. It accounts for intervening events, other actions, settlement, and visible bounds before attributing a change to an action. Reliability is assessed for each claim and decision, without a fixed observation count. Uncertainty is expressed through qualitative estimates or supported ranges rather than invented precision. A baseline using published effect directions, current official state and choices, warnings, deterioration, and recovery opportunities remains available without historical learning.
+Consider cumulative credible losses until the next real remedy. Sustained low or worsening Dignity, a serious story warning or an action loss that would cause failure can justify a higher reserve. Such an exception needs concrete supporting evidence and an exit condition. Do not automatically infer worst-case loss from every uncertainty. Keep incidental gains, accept discrete recovery overshoot and never choose needless harm just to force a statistic into the band. Broader planning must not silently restore a high-wellbeing target near the ending.
 
-Performance and promotion are analysed separately. Skill, Network, and Output are relevant public indicators, but the agent does not assume that they are the only factors or that their weights are fixed and linear. A successful or unsuccessful assessment cannot reveal an exact formula by itself.
+## Decision and learning loop
 
-When actions have similar safety and expected benefits, the more informative action is preferred. Otherwise, learning remains secondary to useful play. The agent accepts low but manageable statistics and avoids unnecessary recovery during growth stages. Actions supporting both growth and recovery are compared by estimated benefit, not by the number of positive labels. Near the ending, recovery may be worthwhile for final outcome quality even without an immediate survival threat.
+Follow the official observe → decide → take_action workflow. At quarterly planning, compare affordable Energy combinations with main-action directions before spending. Include direct work, report preparation, communicating results and obtaining resources where offered; neither intense work nor a key project is automatically superior. Capability and relationship investment remain useful when evidence supports their contribution to sustained results or continued employment.
 
-## Principal risks and intended safeguards
+Before consequential actions, retain the state, intended effect and next useful checkpoint. Distinguish selection, official execution confirmation and actual change. Missing expected gains reduce confidence; check limited official feedback for intervening events or settlement rather than asserting a cap or defect. Do not attribute an aggregate change to a single cause. Repeating the same action requires supported benefit, not just a favourable description.
 
-| Risk | Intended response |
-| --- | --- |
-| Attributing an aggregate change to the wrong action | Check intervening causes and comparable observations; preserve uncertainty when attribution is unresolved. |
-| Becoming overconfident about unknown failure conditions | Consider deterioration and recovery timing, not only current values; absence of warning or failure is not proof of safety. |
-| Missing accumulated or delayed consequences | Retain short, evidence-based notes about unresolved effects and revisit them when related feedback arrives. |
-| Overreacting to one poor result | Distinguish prediction error, decision error, and unexplained outcomes; revise when evidence warrants, immediately when risk is urgent. |
-| Overinvesting in promotion or late growth | Compare remaining payoff time and other ending dimensions; do not assume known scoring weights. |
-| Excessive calls, notes, or repeated analysis | Reuse summaries, query missing information selectively, and reconsider plans only when relevant evidence changes. |
-| Overfitting development events or inferred parameters | Use current-run evidence and general decision criteria, without fixed event answers or unpublished numbers encoded as known rules. |
+Health and Dignity have published 0–10 ranges; Skill, Network and Output do not have published upper bounds. Do not treat those growth values as ten-point scores or sufficient from magnitude alone. Plan before review windows and confirm whether a review has already occurred; later actions cannot repair a completed review.
 
-## Preliminary status and validation plan
+## Efficiency and boundaries
 
-This is an initial design based on the public documentation and our intended strategy. It has not yet been validated through an actual game run, and no experimental performance claims are made.
+Keep one compact summary: grade and warnings, confirmed trend, active objective, unresolved effect and next checkpoint. Reuse it on ordinary turns and write brief English action notes. Trigger deeper analysis only when the relevant evidence changes. More Skills need not mean five analyses each turn, but actual token cost remains to be measured.
 
-After setup and API access, local runs will be used to inspect decision traces, warning responses, prediction errors, promotion planning, token usage, and ending contributions. Failures may reveal weaknesses in the decision procedure; revisions will improve that procedure rather than hard-code hidden thresholds or event answers. Further runs will check whether improvements hold across different observed situations.
+Use only public rules and official MCP observations, actions and logs. Do not inspect internal packages, hidden datasets or simulation databases, infer or encode hidden formulas, memorise named-event answers, or restart an evaluated run to replace a poor outcome. No executable Skill scripts or external-memory mechanism are required.
 
-No executable scripts or separate reference files are proposed for these Skills. The current design relies on concise natural-language instructions and official tools. It does not access internal packages, simulation databases, or closed evaluation data. All submission documents and agent-facing instructions are in English.
+## Validation status
+
+This revision is based on supplied run artifacts and a review of the written instructions. Offline checks cover manifest fields, five-Skill discovery, front matter, references and consistency of priority and reserve policy. They do not establish decision quality or improved score. Review the existing raw events and score report to clarify the apparent growth plateau before spending on further testing. Any later development run should assess survival, reviews, persistent gains, policy exceptions and tokens per month under the official configuration.

@@ -3,7 +3,19 @@ A warm welcome to everyone joining the TechArena Career Simulation! 👾🥳
 
 This TechArena track is **Career Survival Agent**. Your agent joins a product R&D team as a new hire and must survive and thrive over a 48-month career. Along the way, it will face story events, quarterly choices, performance reviews, and the long-term consequences of every decision.
 
-Your job is to design the Skills that guide the agent. This repository contains the local runner, an empty `example_preliminary_structure/` with the required preliminary layout, and `example_submission_structure/` with the required final-submission layout and starter text. Copy `example_submission_structure/` to `solution/`, replace the sample text and the empty `presentation.mp4`, then use `solution/` for local play and for the final ZIP. `solution/` is not included in the clone.
+Your job is to design the Skills that guide the agent. This repository contains the local runner, the team's five-Skill strategy in `example_preliminary_structure/`, and `example_submission_structure/` as a generic final-submission template. For the current team strategy, copy `example_preliminary_structure/` to `solution/`, add the required English `presentation.mp4`, and follow the submission documentation before creating the final ZIP. `solution/` is not included in the clone.
+
+## Nanva strategy
+
+The current strategy lives in [`example_preliminary_structure/`](example_preliminary_structure/README.md). It prioritises sustained Output, uses explicit P0–P4 conflict rules, and normally accepts Health and Dignity around 2–3 as a chosen risk policy, not a known safe threshold. The manifest, five Skills and design documents are maintained together.
+
+This directory also includes the documents needed for local loading without a presentation video. After the official environment is configured, an intentionally started game can use:
+
+```bash
+uv run python -m career_sim_runner play --submission example_preliminary_structure
+```
+
+That command starts a model-backed game and incurs API usage. No game was run to validate this revision. Read the strategy README before preparing a final submission; the required English presentation video is still absent.
 
 Submit the preliminary design on the official competition website: <https://techarena-uk.hydro.ac/>.
 
@@ -29,4 +41,4 @@ The docs also explain how to obtain your competition API key, the game handbook 
 
 If anything is still unclear after reading the documentation, reach out to us on Discord: <https://discord.gg/Ds4JC3gJjj>. We reply during working hours.
 
-Good luck, and have fun! 
+Good luck, and have fun!
