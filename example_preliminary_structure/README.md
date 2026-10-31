@@ -1,41 +1,25 @@
-# Nanva Career Agent
+# Nanva Career Agent — Score-Aware Candidate
 
-This directory contains the current five-Skill strategy, its manifest and design documents. It supports the runner's local layout without a presentation video. It is not a complete final competition package: the team's English `presentation.mp4` still needs to be supplied.
+This is a separate candidate revision of the existing five-Skill agent. It preserves JiuwenSwarm 0.2.4b3 single-agent compatibility and the five existing Skill names. It has not been evaluated in a new real game.
 
 ## Strategy
 
-The default objective is sustained visible Output. Health and Dignity normally operate around 2–3 each as an aggressive team policy, not a known safety threshold. Use surplus reserves for worthwhile productive gains; do not spend resources merely to restore high wellbeing. Keep incidental gains and never deliberately lower a statistic without benefit.
+Use P0 official constraints and accurate observations; P1 credible threats to completion; P2 advancement and performance; P3 incremental ending value; P4 optional development. The canonical contract and Months 43–48 endgame policy are in plan-growth-and-promotion. Output supports career outcomes rather than dominating every decision. Use dynamic Health reserves and separate Dignity reasoning, conditional performance recovery and current-run effect verification.
 
-The shared priority contract is in `manifest.json` under `instruction`; install the manifest and five Skills together:
-
-1. P0: official constraints and confirmed state, including phase, choices and Energy.
-2. P1: credible failure before another effective remedy, including imminent dismissal.
-3. P2: active performance recovery.
-4. P3: sustained Output.
-5. P4: broader career development and remaining-horizon planning.
-
-These are instructions for one agent, not runtime-enforced scheduling or multiple agents. Apply the highest active priority proportionately, then use remaining resources productively. A low statistic alone does not automatically activate P1; a concrete warning or credible deterioration may justify an exception to the operating band.
-
-## Skill responsibilities
-
-| Skill | Use |
+| Skill | Responsibility |
 | --- | --- |
-| `plan-growth-and-promotion` | Maintain priorities, quarterly planning and the career horizon |
-| `drive-sustained-output` | Compare productive routes and acceptable costs |
-| `recover-performance` | Revise and track the plan after weak reviews or capability warnings |
-| `manage-risk-and-energy` | Select current choices and execute the actual Energy budget |
-| `review-and-learn` | Verify consequential effects and correct unsupported expectations |
+| plan-growth-and-promotion | Shared priorities, quarterly Main selection, reviews, promotion and horizon |
+| drive-sustained-output | Productive routes and sustainable incremental benefit |
+| manage-risk-and-energy | Story choices, workload costs, prevention, urgent response and Energy execution |
+| recover-performance | Evidence-based correction and timely de-escalation |
+| review-and-learn | Accurate effects, unresolved issues and one compact session summary |
 
-Use one compact shared summary and brief English notes. Ordinary turns do not need five separate analyses. Keep the official runner and identity prompt unchanged.
+These are one agent's responsibilities, not separate agents or five compulsory analyses per turn. All execution uses currently available official MCP choices. Follow the manifest's soft note/summary lengths, reuse fresh official observations where permitted, and verify uncertain action completion before retrying after interruption. Necessary verification takes precedence over brevity.
 
-## Local use and submission status
+This directory documents the current strategy; earlier repository overviews describing Output-first planning or a fixed Health/Dignity band are superseded by this revision.
 
-Use the official pinned JiuwenSwarm 0.2.4b3 environment with `mode: agent`. From the repository root, `uv run python -m career_sim_runner play --submission example_preliminary_structure` explicitly starts a game and uses API credit. This update does not run that command.
+## Local evaluation and final packaging
 
-For a final submission, copy this directory to the required top-level `solution/` folder, supply the team's real English presentation video, update the decision report with any subsequent results, and follow `docs/submission.rst`. A final validation check will currently report the missing video; no placeholder video is presented as a completed deliverable.
+From the official participation repository, the supported invocation is `uv run python -m career_sim_runner play --submission <absolute-path-to-this-solution-directory>`. Running it starts a real game and uses model API credit; this revision did not execute it. Use the pinned JiuwenSwarm environment and existing official configuration.
 
-The previous run motivated this redesign. This revised strategy has not been played, so its score, stability and token cost remain unvalidated. See `design/skills_design.md` and `design/decision_report.md` for evidence and limitations.
-
-## Lean instruction update
-
-Shared rules are consolidated in the manifest. Ordinary action notes normally stay within 40 words, consequential quarterly or assessment notes within 100, and the shared checkpoint summary within 180. These are soft output guidelines; required observations and outcome, budget and phase checks remain necessary. Read unchanged Skills only while needed content is absent, and retrieve only missing decision-relevant logs. No runtime or accounting changes are included. Agent-facing whitespace word count decreased from 3,127 to 1,453 (53.5%); this is not a measured token reduction. No new game was run.
+The candidate includes the local-play documents and five Skills. A real English presentation.mp4 is still required for the final submission; no placeholder is included. Final packaging must contain only the required top-level solution deliverables, never experiment logs, databases or revision reports. See the official submission documentation.

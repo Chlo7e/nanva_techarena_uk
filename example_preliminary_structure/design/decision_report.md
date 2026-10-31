@@ -1,30 +1,25 @@
 # Decision Report
 
-## Evidence reviewed
+## Evidence and motivation
 
-This report uses the team-supplied `transcript-20261031T140046Z.log` and `1st_Game.rtf`, plus public repository documentation. The transcript includes agent explanations but not complete raw tool returns. The replay may aggregate multiple Energy choices. The exact installed Skill version for that run has not been verified against repository contents.
+The participant-generated score report for the previous five-Skill local run, dated 2026-10-31 with run timestamp 215047Z, reports 35 survived months, career level L4 and quantitative_score 44.53. Its official observation stream ends with Health zero and Blackout. The recorded submission path identifies the separate five-Skill baseline; without an archived content hash, the path alone does not prove every byte currently present matches the installed run version.
 
-## Observed result
+The final quarterly sequence ended with Health 5. Subsequent observations showed Health 3, then 1, then 0 before another quarterly recovery phase. The last story menu did not offer direct Health recovery. The agent's notes recognised urgent Health risk but did not adequately reconcile the final growth choice with that concern. These observations support reviewing prevention and decision consistency; they do not establish that a particular unplayed option would certainly have saved the run. The preceding advancement and technical growth remain strengths worth preserving.
 
-The run ended at month 24, at L1, with quantitative score 28.84. The stated ending was dismissal for capability after a second weak half-year review. Final visible statistics included Health 10, Dignity 7, Skill 9, Network 1 and Output 2; reported Wealth was 7.2. The visible reviews at months 6 and 12 were C and at month 18 were D with a last-chance warning. These observations describe one run, not reusable hidden thresholds or dismissal counters.
+Public handbook, rules, failure/ending and MCP documentation provide the 48-month horizon, outcome dimensions, ranges, action directions, review cadence and permitted interfaces. Current observed phase and already-issued feedback govern execution even when a general timeline is insufficiently precise. The Month 48 phase order was not demonstrated by this 35-month run.
 
-## Decision weaknesses
+## Targeted changes
 
-- The agent repeatedly treated Skill 9 as already strong enough. Public documentation does not establish a ten-point scale or that this value is sufficient for promotion or performance.
-- All seven displayed quarterly main actions selected a key project. The agent repeatedly intended to improve Output and Network, but did not demonstrate that predicted gains persisted or revise its strategy when progress remained weak.
-- A last-chance employment warning did not lead to a clearly validated correction. Hidden-risk concerns repeatedly took precedence without adequately comparing the timing and remedies for poor performance.
-- Explanations frequently repeated the same decision. The report records 20,000,885 total tokens over 24 survived months, approximately 833,370 per month; those totals do not isolate which context or tool behaviours caused the cost.
+The shared contract now places advancement and performance alongside survival and broader ending value, rather than treating Output as the default destination of every spare resource. Incremental benefit is judged qualitatively from the current state, remaining horizon and supported effects. Published ending dimensions guide coverage without turning score-report contributions into action weights or unpublished formulas.
 
-Growth statistics often remained near Skill 9, Network 3 and Output 3. This is an unresolved observation, not proof of a simulator cap or defect. Raw official event feedback is needed to distinguish action effects, settlement, intervening events and display behaviour. A replay showing one Energy choice does not prove that later choices were omitted.
+The fixed Health/Dignity operating band is removed. Health reserve adapts to losses, workload and time to the next real remedy. Dignity is planned separately. General examples distinguish extra personal-time commitments from resourced or replacement work. A crisis during a story is handled through the actual menu, while earlier reserve planning is reviewed without claiming a missing recovery action was available.
 
-## Revision and trade-offs
+The endgame mode preserves survival and remaining promotion opportunities, plans reserve at Month 45, discounts unattainable delayed benefits at Months 46–47, and compares immediate final choices at Month 48 only when offered. Already-issued reviews cannot be improved retroactively. Main Action selection explicitly considers alternatives to a key project.
 
-The revised five-Skill design adds sustained-Output planning and conditional performance recovery, with a shared P0–P4 conflict contract. It checks confirmed effects instead of treating intended action benefits as accumulated progress. Normal Health and Dignity reserves are targeted around 2–3 as an aggressive team preference; this is not a claim that those values are always safe. Concrete urgent-risk exceptions remain possible and must end when their rationale no longer applies.
+Performance recovery becomes conditional and reversible. B or better results, promotion or confirmed improvement trigger reassessment rather than perpetual sprinting or automatic clearance of all warnings. Feedback distinguishes declared effects, immediate changes, settlement and delayed consequences. Concise summaries reduce avoidable repeated reasoning without suppressing required observations.
 
-This policy accepts more risk to avoid spending resources on unnecessary recovery. It may improve productive allocation, but it may also increase early-failure exposure. Neither outcome is established without a run. The strategy does not deliberately lower healthy statistics for no benefit or encode event-specific answers from the first game.
+## Validation and remaining risks
 
-## Checks and next evidence
+Offline validation covers manifest and five-Skill structure, English content, consistency and synthetic workload, resource, review and endgame scenarios. Scenario walkthroughs inspect the written policy, not an executed actor. No real game or model API was invoked for this revision, and no improvement in score, completion rate or token usage is claimed.
 
-Written scenario review covers productive surplus spending, stable reserves in the target band, imminent failure competing with dismissal, contradictory effect predictions, and short remaining payoff time. Offline structural checks cover the manifest and five Skill files. They do not simulate the agent or prove compliance with the intended behaviour.
-
-No new paid game was run for this revision. Before interpreting further scores, inspect the existing official events JSONL and score report for a quarterly sequence with pre-action state, confirmed action, immediate outcome and subsequent settlement. Do not inspect internal simulator packages or databases. Later development evaluation should compare sustained Output, review outcomes, survival, recovery exceptions and tokens per month. No improved score or completed final presentation is claimed.
+Story Health effects remain uncertain; estimates can be too protective or too optimistic. Different failure directions can conflict. Expected gains may not appear in the next observation, and endgame opportunities must be confirmed from the actual phase. The next authorised real evaluation should check decision consistency, advancement, survival, confirmed outcomes and token usage, while preserving failed runs. The final presentation video remains a separate required deliverable.
