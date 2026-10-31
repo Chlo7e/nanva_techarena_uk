@@ -17,6 +17,8 @@ For a consequential choice, retain the phase, pre-action state and intended bene
 4. Delayed story consequences or later persistence.
 5. Unverified hypotheses about causes or alternatives.
 
+Reuse a fresh official observation when it already supplies the needed state and the official workflow permits reuse; do not issue a redundant call merely to repeat it.
+
 A planned or agent-narrated success is not official execution confirmation. Official positive feedback is evidence for what it actually states, not automatic closure of unrelated risks. When narrative and flags or statistics conflict, preserve both and continue only as the official state permits.
 
 If expected gains are absent, mark the cause unresolved and reduce confidence. Use current feedback and only necessary recent official logs to check for intervening events or settlement. Do not assign aggregate changes to one cause or invent caps, defects, decay or a monthly cost formula. A substantial or repeated Health loss should change later assessment of similar resource trade-offs, without converting an event into a fixed answer rule. Do not infer a stable trend from one observation.
@@ -32,6 +34,10 @@ Update changed information only:
 - Current priority/objective and next meaningful recovery, review or promotion opportunity.
 
 Health and Dignity have published 0–10 ranges; Skill, Network and Output have no published upper bounds. Do not call an absolute growth value sufficient or infer promotion distance. Record actual returned values even when unexpected. Update the dynamic reserve from experience rather than enforcing a numeric band.
+
+## Recover interrupted execution
+
+After interruption, refusal or context loss, preserve the session and observe current state. If action completion is unclear, inspect only necessary recent official logs before retrying. Never equate intention or refusal with success, replay a stale choice, or bypass a refusal or safeguard. If the same unresolved execution failure recurs, use the official runner recovery/error path and report the concrete blocker instead of looping identical requests.
 
 ## Change the plan proportionately
 

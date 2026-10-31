@@ -14,7 +14,9 @@ Use P0 official constraints and accurate observations; P1 credible threats to co
 | recover-performance | Evidence-based correction and timely de-escalation |
 | review-and-learn | Accurate effects, unresolved issues and one compact session summary |
 
-These are one agent's responsibilities, not separate agents or five compulsory analyses per turn. All execution uses currently available official MCP choices.
+These are one agent's responsibilities, not separate agents or five compulsory analyses per turn. All execution uses currently available official MCP choices. Follow the manifest's soft note/summary lengths, reuse fresh official observations where permitted, and verify uncertain action completion before retrying after interruption. Necessary verification takes precedence over brevity.
+
+This directory documents the current strategy; earlier repository overviews describing Output-first planning or a fixed Health/Dignity band are superseded by this revision.
 
 ## Local evaluation and final packaging
 
