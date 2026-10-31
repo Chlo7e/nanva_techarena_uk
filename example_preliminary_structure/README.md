@@ -6,7 +6,7 @@ This directory contains the current five-Skill strategy, its manifest and design
 
 The default objective is sustained visible Output. Health and Dignity normally operate around 2–3 each as an aggressive team policy, not a known safety threshold. Use surplus reserves for worthwhile productive gains; do not spend resources merely to restore high wellbeing. Keep incidental gains and never deliberately lower a statistic without benefit.
 
-The shared priority contract is in `skills/plan-growth-and-promotion/SKILL.md`:
+The shared priority contract is in `manifest.json` under `instruction`; install the manifest and five Skills together:
 
 1. P0: official constraints and confirmed state, including phase, choices and Energy.
 2. P1: credible failure before another effective remedy, including imminent dismissal.
@@ -35,3 +35,7 @@ Use the official pinned JiuwenSwarm 0.2.4b3 environment with `mode: agent`. From
 For a final submission, copy this directory to the required top-level `solution/` folder, supply the team's real English presentation video, update the decision report with any subsequent results, and follow `docs/submission.rst`. A final validation check will currently report the missing video; no placeholder video is presented as a completed deliverable.
 
 The previous run motivated this redesign. This revised strategy has not been played, so its score, stability and token cost remain unvalidated. See `design/skills_design.md` and `design/decision_report.md` for evidence and limitations.
+
+## Lean instruction update
+
+Shared rules are consolidated in the manifest. Ordinary action notes normally stay within 40 words, consequential quarterly or assessment notes within 100, and the shared checkpoint summary within 180. These are soft output guidelines; required observations and outcome, budget and phase checks remain necessary. Read unchanged Skills only while needed content is absent, and retrieve only missing decision-relevant logs. No runtime or accounting changes are included. Agent-facing whitespace word count decreased from 3,127 to 1,453 (53.5%); this is not a measured token reduction. No new game was run.

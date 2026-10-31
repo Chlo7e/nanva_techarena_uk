@@ -1,32 +1,16 @@
 ---
 name: review-and-learn
-description: Verify consequential action outcomes, maintain a compact evidence summary, and revise failed predictions during Career Survival Agent play; use after quarterly actions, warnings, assessments, or unexpected state changes.
+description: Verify quarterly and other consequential outcomes; correct failed predictions, maintain compact memory and recover safely after interrupted execution.
 ---
 
-# Review and Learn
+# Review And Learn
 
-Follow the official workflow in the current session. Use only public rules and official MCP feedback. Never inspect internal packages or databases, reconstruct hidden formulas, or encode event-specific answers. Stop at the ending; do not restart to replace an unfavourable result.
+For a quarterly or otherwise consequential action, retain relevant pre-state, phase and one expected effect. Use official action feedback and the next required observation to distinguish planned, attempted and confirmed actions. Do not issue an extra observation if an existing fresh result suffices and the official workflow allows reuse.
 
-## Priority: P0 — evidence, not strategic control
+Compare expected and observed gains. If materially different, check available feedback and only necessary logs for intervening events or settlement. Do not attribute aggregate changes to one cause, invent a cap/decay/bug, or keep using the predicted gain as fact. Record unresolved cause and reduced confidence; continue legal play from actual state. Before repeating an ineffective route, compare alternatives and state the evidence supporting repetition. Do not investigate indefinitely.
 
-Follow the shared priority contract in plan-growth-and-promotion: P0 constraints/evidence, P1 urgent continued-play risk, P2 performance recovery, P3 sustained Output, P4 broader planning. Correct unsupported facts and predicted gains before they guide a choice. This priority does not justify endless analysis, default recovery, or suspending an urgent legal action until every uncertainty is resolved. Use available feedback, retain uncertainty and let the highest active strategic priority choose.
+Health/Dignity are 0–10; Skill/Network/Output have no published upper bound. Never call a growth attribute sufficient merely because it looks high. Separate published rules, observed facts and hypotheses; the chosen reserve band is policy, not safety evidence. Route weak assessments to recover-performance.
 
-## Verify before learning
+After interruption, refusal or context loss, preserve the session and observe current state. If action completion is unclear, inspect only the necessary recent official logs before attempting it again. Never equate an intention or refusal with success, replay a stale choice, or bypass a refusal/safeguard. If the same unresolved execution failure recurs, use the official runner's recovery/error path; report the concrete blocker rather than looping identical requests or claiming completion.
 
-For a consequential action, retain its pre-action state, phase and predicted benefit. Compare the next official feedback: what was selected, what was confirmed, and what changed. A narrative claiming success is not confirmation.
-
-Verify actual phase and Energy before subsequent choices. A replay may combine Energy actions; absence from its display alone does not prove omission.
-
-If expected gains are absent, mark the cause unresolved and reduce confidence. Check available feedback and only necessary official logs for intervening events or settlement. Do not assign aggregate changes to one cause or invent a cap, decay rate or defect. Continue legal play from observed state if unresolved.
-
-## Update decisions
-
-Health and Dignity range from 0–10. Skill, Network and Output have no published upper bound. Do not treat them as scores out of ten or sufficient from magnitude alone. Use trends and assessments without inferring hidden thresholds.
-
-Keep the chosen 2–3 Health/Dignity operating band separate from these published ranges. Never present it as evidence of safety. If recovery is repeatedly selected above 3, check whether a specific continuing P1 exception supports it; otherwise flag a policy deviation and return resources to the active productive plan. Incidental gains above 3 are not a policy failure.
-
-Send weak assessment evidence to recover-performance. Retain repeated actions when observed benefit supports them against alternatives, not because their descriptions sound useful.
-
-Maintain one short summary: grade and warnings, confirmed trend, active priority, unresolved effect and next checkpoint. Update changed information only. Use brief English notes; avoid duplicating events, options or explanations.
-
-After context loss, recover official state and only needed logs; do not assume external memory. At the ending, report outcomes without treating score contributions as marginal action values or a reusable hidden formula.
+Maintain the shared compact summary in available context and permitted action notes; external persistence is not required. Reuse it rather than copying histories. At the ending, report required outcomes once; do not treat score contributions as marginal effects or recovered hidden formulas.

@@ -12,7 +12,7 @@ Use JiuwenSwarm 0.2.4b3 with `mode: agent`. Five Skills organise one agent's dec
 
 | Skill | Trigger | Contribution |
 | --- | --- | --- |
-| `plan-growth-and-promotion` | Quarterly planning, assessments, promotion or changed horizon | Shared priority contract and one current career objective |
+| `plan-growth-and-promotion` | Quarterly planning, assessments, promotion or changed horizon | Quarterly coordination and one current career objective; shared priorities live in the manifest |
 | `drive-sustained-output` | Quarterly resource planning or meaningful delivery opportunity | Productive route, affordable trade-off and expected observable benefit |
 | `recover-performance` | Weak grade, capability warning or failing corrective plan | Concrete plan revision and recovery checkpoint |
 | `manage-risk-and-energy` | Story or Energy choice | Legal execution, actual budget and proportionate risk management |
@@ -57,3 +57,9 @@ Use only public rules and official MCP observations, actions and logs. Do not in
 ## Validation status
 
 This revision is based on supplied run artifacts and a review of the written instructions. Offline checks cover manifest fields, five-Skill discovery, front matter, references and consistency of priority and reserve policy. They do not establish decision quality or improved score. Review the existing raw events and score report to clarify the apparent growth plateau before spending on further testing. Any later development run should assess survival, reviews, persistent gains, policy exceptions and tokens per month under the official configuration.
+
+## Lean instruction implementation
+
+Common priorities, routing, information boundaries and concise-output guidance now live in manifest.instruction. Preserve this manifest when installing the five Skills. Routine notes normally use at most 40 words, material decisions 100 words and checkpoint summaries 180 words, with exceptions for necessary correctness. Avoid duplicate decision preambles and rereading available unchanged instructions. Verify quarterly outcomes and recover interrupted actions from official state and necessary logs; never equate an intended action with success. These changes preserve the five responsibilities and reserve policy.
+
+The manifest plus Skill files decreased from 3,127 to 1,453 whitespace-delimited words. This measures instruction length, not model tokens or runtime savings. Basic structure and ZIP checks passed locally; the standard Skill validator could not run because PyYAML was unavailable. No paid run, token-efficiency improvement or score improvement is claimed.
