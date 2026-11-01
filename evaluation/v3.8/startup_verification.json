@@ -1,0 +1,37 @@
+{
+  "run_id_utc": "20261101T215432Z",
+  "new_game_seq": 25,
+  "five_full_skills_before_new_game": true,
+  "reads": [
+    {
+      "name": "plan-growth-and-promotion",
+      "result_seq": 24,
+      "sha256": "76780d0740cb37ceed67b3ea13115d79255235cc2b14e851be50e082e05cd644",
+      "full_body_match": true
+    },
+    {
+      "name": "manage-risk-and-energy",
+      "result_seq": 22,
+      "sha256": "65b51385271835a31ca90f8313ad4613231e21686ddea2cd514df65064e189b9",
+      "full_body_match": true
+    },
+    {
+      "name": "drive-sustained-output",
+      "result_seq": 20,
+      "sha256": "243742ee2aaea258f6c01a7a86dd80cb1ad58db28c3833a36e84031801ed1d90",
+      "full_body_match": true
+    },
+    {
+      "name": "recover-performance",
+      "result_seq": 18,
+      "sha256": "8ebdf7f222367a5350ce697b51ddd906e06f57cbd50a08884ce149a02d067a45",
+      "full_body_match": true
+    },
+    {
+      "name": "review-and-learn",
+      "result_seq": 16,
+      "sha256": "ff2c7b02c81e6961021e4618bd5f53a9d783d7adc8855286e09970f8cb22e26b",
+      "full_body_match": true
+    }
+  ]
+}

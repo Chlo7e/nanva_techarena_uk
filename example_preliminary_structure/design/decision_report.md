@@ -1,21 +1,58 @@
-# Decision Report — V3.1 Risk Follow-Through Candidate
+# Decision Report — V3.8
 
-The historical V0 baseline completed 48 months, reached L5 and returned quantitative_score 64.96. Final observed Health and Dignity were 10, Skill 118, Network 53 and Output 38; ending Wealth was 29.5. This is one local outcome, not an official three-run score or proof of a universally superior policy.
+## What we wanted the agent to become
 
-The baseline used all 3 Energy in every one of its 16 quarters. Some later quarters applied several successful actions between observations, so a summary showing one observation followed by Main does not establish missing expenditure. The revised procedure nevertheless verifies current phase and budget before each further selection; it does not preserve unverified intermediate assumptions for token savings.
+Our objective is an ambitious contributor who creates useful work, develops capability and collaboration, and turns demonstrated contribution into responsibility and income. The agent must also recognise when a specific threat requires intervention and when the remaining horizon changes the value of an investment. Neither constant recovery nor constant work is sufficient on its own.
 
-A pure Health recovery was chosen at the published maximum with no separately supported benefit. Other high-Health recoveries had positive headroom and cannot all be labelled errors without considering workload, planned costs and the next remedy. The revision filters zero-gain pure recovery, compares useful headroom against credible exposure, and ends recovery when the reserve is adequate. It preserves lower-Health protection and the generic workload examples that supported survival.
+We use public rules and current-session tool feedback to make those choices. Costs, available actions, phase and observable effects constrain the plan. Unknown promotion mechanisms and latent risks remain unknown; we do not encode event-answer mappings, inspect simulator internals or turn ending-score contributions into marginal action formulas.
 
-In that historical baseline, repeated official risk warnings and a single defuse action motivated a more explicit current-run risk comparison. Its final Risk Control contribution of 4/10 does not identify a hidden cause or guarantee that another remediation action would improve the score. Productive and performance-recovery choices remain conditional on diagnosed needs and remaining review/promotion opportunities.
+## What development taught us
 
-Historical V3 run 20261101T023531Z loaded all five complete Skill bodies before new_game, then ended in Month 36 at L4, quantitative_score 43.42, with the official failure reason of a second major trust blow-up. Deduplicated events show 25 successful Energy actions spending all 33 points across 11 completed quarters, 11 successful Main actions, and 14 omitted intermediate observations. Persistent warnings, a major incident followed by reassurance, and unexplained bundle-gain mismatches support stronger follow-through and verification, not another loading fix. The evidence is in the participant-generated events, transcript and score_report for that run. V3.1 makes these targeted team-rule changes; no alternative action is proven to have prevented elimination, and no event-answer mapping or hidden mechanism is inferred. V3.1 has not been played; survival, score, token use and runtime compliance remain unmeasured. The final presentation video remains missing.
+Earlier development exposed several different problems. Complete Skill loading had to be made an explicit startup requirement: a listed name or description is not a loaded decision procedure. Once loading worked, poor choices still required a strategy diagnosis rather than another loading change.
 
-## Earlier V2 quality-only step
+Risk follow-through needed to outlast reassuring language. A confirmed incident and a fresh warning are different evidence, and a later smile does not undo either. We therefore retained incident history, explicit escalation triggers, supported mitigation and evidence-based exit conditions. Recovery and risk management remain separate: high Health and Dignity cannot establish that trust risk has been resolved.
 
-The V2 step changed Skill descriptions and grouped existing V1 content into when-to-use, required evidence, procedure, limits, verification and exit sections. At that V2 step, all V1 section bodies were retained verbatim, including the existing communication guidance; new summaries restated those rules without adding strategy or a token policy. V3 subsequently compresses that wording while preserving its decision rules. The quality effect is an unofficial judgement, not a measured official score or proof of runtime behaviour. More explicit organisation may also increase text length.
+Resource allocation also needed component-level reasoning. Pure recovery at the public maximum wastes its recovery component, but capped Dignity does not invalidate an action's useful Network or Output gain. A plan should change when observed gains differ from its assumptions. The agent must observe after an Energy action and revise the remaining budget, rather than execute a stale sequence.
 
-## Token-only layer
+The ending raised a timing problem. A completed career review cannot be improved by later Output, even while the game's ending score is still pending. We made that distinction explicit and retained a separate final-two-quarter recovery plan. Month 45 planning protects work that cannot fit in the final 3E budget; Month 48 decisions use actual gaps and remaining actions.
 
-This layer preserves V2's decision rules, caps, workload examples, risk protection and actual phase/action verification. It removes repeated explanations of the same rule, retains six navigable sections per Skill, and uses graduated context with a replace-in-place summary of about 120 words when sufficient. Ordinary narration should not duplicate action notes or restate the entire observation; consequential decisions retain the detail they need. Existing action-note limits remain soft and critical context may exceed the summary target.
+V3.7's strict ordering then exposed a different design risk: if the first Output difference always wins, useful learning or networking can repeatedly lose their place. Adding the word "aggressive" does not specify how to compare those investments. V3.8 expresses our preference as feasible investment over time, with delivery leading overall and genuine supporting commitments.
 
-The successful baseline already read each Skill and the handbook only once and kept all action notes short. No repeated-read or long-note savings are claimed. Repeated surrounding narration and redundant instruction text remain possible efficiency targets; exact input-token attribution is unavailable. Runtime prompt assembly and accounting are unchanged. No survival, score or token-use improvement has been measured for V3.1.
+## Why V3.8 uses an adjustable 3/2/1 allocation
+
+The ordinary two-quarter starting point is 3E delivery, 2E learning and 1E network. It is a team policy hypothesis, not an official ratio or measured optimum. The two separate 3E budgets, actual action costs and legal phases remain binding. A 2E need cannot be paid with two disconnected 1E leftovers.
+
+Observed compound gains can cover a supporting purpose without forcing a redundant dedicated purchase. Only relevant current-window progress matching the proposed useful benefit counts. Praise, large totals and future promises do not. Energy spending and realised benefit are separate: an ineffective action consumes its budget but does not establish the intended gain.
+
+This makes the allocation adaptive without letting every small Output advantage erase support. Specific delivery commitments, time-limited advancement, active danger or justified recovery can revise the plan. The agent records the concrete reason and remaining route, and changes the next plan after repeated misses instead of accumulating purchase debt.
+
+The once-only first-quarter learning slot remains a bounded team choice. Its value is not guaranteed and zero gain does not trigger a repeat. The early recovery stopping point of 7 likewise expresses willingness to spend; it is not a safety line or a requirement to keep resources at 7. The final-two-quarter goal of 10 is subordinate to urgent danger and feasibility.
+
+## Observed results and their limits
+
+The selected V3.8 run is `20261101T215432Z`. It completed all 48 months, reached L5 and returned a quantitative score of 71.17. The report records Wealth 44, combined Health/Dignity 20, Skill 116, Network 46 and Risk Control contributing 8/10. Startup events verify all five complete Skill bodies before `new_game`.
+
+| Recorded local run | Level | Game score | Total tokens | Token efficiency / 100 | Game + token contribution |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Original V3.1 — 20261101T155132Z | L6 | 68.95 | 52,752,831 | 76.04 | 62.76 |
+| V3.8 — 20261101T215432Z | L5 | 71.17 | 57,470,364 | 72.11 | 64.15 |
+
+The last column applies the published 80% game and 10% token weights and excludes document quality. V3.8's total tokens divided by 48 gives 1,197,299.25 tokens per month; its token efficiency is 72.10803. Its unrounded game-plus-token contribution is 64.146803. The report's `competition_partial_score` is not the game input for that calculation.
+
+The V3.8 run scored higher overall despite a lower final level and worse token efficiency than the recorded V3.1 run. That supports selecting this completed candidate for submission, not claiming better promotion, lower cost, reliable survival or a causal benefit from one particular rule. These are individual local runs. Official evaluation uses three-run averages, and document quality and any expert review remain separate.
+
+The release preserves the evaluated manifest and all five Skill bodies exactly. Documentation was revised after the run to describe the final design and observed result. The separate book-derived branch and local parallel-run isolation tooling are not part of these Skills.
+
+## Generality, limitations and the agent–Skill relationship
+
+The procedures depend on observable properties: workload, supported gains, affordability, distinct warnings, remedy timing and remaining opportunities. They do not depend on recognising a development story's exact wording. If costs or options change, the current menu governs, budgets are replanned and unsupported expected gains lose credit. If review timing differs, issued outcomes and actual remaining opportunities govern the decision.
+
+Robustness remains limited by interpretation. The model can overestimate a benefit, misclassify a warning, compress away an important fact or fail to follow an instruction it successfully loaded. The 3/2/1 preference can also be inefficient in a changed environment. More constraints add context and can make trade-offs harder. Our feedback and concise-summary rules address these problems but do not eliminate them.
+
+We think of the agent as a player and the Skills as its coach. Skills give it a game plan, division of responsibilities, situational checks and a way to learn from feedback. The player still has to interpret the situation and execute. A coach that gives only prohibitions can produce hesitation; one that gives only ambition does not resolve resource conflicts. Good Skills make the intended behaviour concrete while leaving room for evidence-based adaptation. They are guidance, not a runtime guarantee or a substitute for measured results.
+
+No custom scripts or external reference files are included because these decisions rely on the current official observation and menu. A fixed answer table would not solve the generalisation problem. The five Skills and manifest provide the necessary procedures directly, with one current-run summary rather than a growing external knowledge store.
+
+## Submission status
+
+The code and written documents are prepared. The team's real English `presentation.mp4` is still pending and must be added before final validation and ZIP submission. Its absence is a packaging blocker, not a missing requirement that the organisers will supply.

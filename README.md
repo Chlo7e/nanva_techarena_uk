@@ -1,59 +1,58 @@
-# TechArena: Career Survival Agent
-A warm welcome to everyone joining the TechArena Career Simulation! 👾🥳
+# Nanva — TechArena Career Survival Agent
 
-This TechArena track is **Career Survival Agent**. Your agent joins a product R&D team as a new hire and must survive and thrive over a 48-month career. Along the way, it will face story events, quarterly choices, performance reviews, and the long-term consequences of every decision.
+Nanva is a single-agent career strategy built from five coordinated English Skills for JiuwenSwarm **0.2.4b3**. The agent aims to create useful work, develop capability and collaboration, pursue advancement, respond to evidenced danger, and finish the 48-month simulation with useful remaining resources.
 
-Your job is to design the Skills that guide the agent. This repository contains the local runner, the team's five-Skill strategy in `example_preliminary_structure/`, and `example_submission_structure/` as a generic final-submission template. For the current team strategy, copy `example_preliminary_structure/` to `solution/`, add the required English `presentation.mp4`, and follow the submission documentation before creating the final ZIP. `solution/` is not included in the clone.
+## Current candidate: V3.8
 
-## Nanva strategy
+The selected candidate is **V3.8 Two-Quarter Investment**, in [`example_preliminary_structure/`](example_preliminary_structure/README.md). The directory keeps its historical repository name; it contains the current team's strategy, not the generic example. Its `manifest.json` and all five `SKILL.md` files are byte-identical to the V3.8 candidate evaluated in run `20261101T215432Z`.
 
-The current strategy lives in [`example_preliminary_structure/`](example_preliminary_structure/README.md). It uses explicit P0–P4 conflict rules to balance immediate survival, career advancement and final scoring, with dynamic Health reserves and separate Dignity checks. The manifest, five Skills and design documents are maintained together.
+V3.8 completed 48 months at **L5**, with **71.17** game points. Its game and token components contribute **64.15** points under the automated-score weights, before document quality. These are results from one local run, not an official three-run average.
 
-This directory also includes the documents needed for local loading without a presentation video. After the official environment is configured, an intentionally started game can use:
+The strategy starts ordinary two-quarter windows at **3 Energy for delivery, 2 for learning and 1 for networking**. Each quarter still has a separate 3-Energy budget. Actual compound gains may cover a supporting need; urgent risk and the final two quarters' Health/Dignity recovery take precedence. The allocation is adjustable, not a compulsory repeating action sequence or a claim of optimality.
+
+| Skill | Responsibility |
+| --- | --- |
+| [plan-growth-and-promotion](example_preliminary_structure/skills/plan-growth-and-promotion/SKILL.md) | Shared priorities, feasible investment windows, advancement and remaining opportunities |
+| [manage-risk-and-energy](example_preliminary_structure/skills/manage-risk-and-energy/SKILL.md) | Legal resource execution, risk triggers and exit, separate recovery policies |
+| [drive-sustained-output](example_preliminary_structure/skills/drive-sustained-output/SKILL.md) | Useful contribution and delivery, learning and collaboration trade-offs |
+| [recover-performance](example_preliminary_structure/skills/recover-performance/SKILL.md) | Diagnose weak feedback and revise ineffective corrective plans |
+| [review-and-learn](example_preliminary_structure/skills/review-and-learn/SKILL.md) | Verify actual effects and retain one compact current-run summary |
+
+All five complete bodies must load before `new_game`. They guide one agent; they are not separate agents.
+
+## Recorded local results
+
+| Version | Run ID (UTC) | Months | Level | Game score | Total tokens | Token efficiency / 100 | Game + token contribution |
+| --- | --- | ---: | --- | ---: | ---: | ---: | ---: |
+| Original V3.1 | 20261101T155132Z | 48 | L6 | 68.95 | 52,752,831 | 76.04 | 62.76 |
+| **V3.8** | **20261101T215432Z** | **48** | **L5** | **71.17** | **57,470,364** | **72.11** | **64.15** |
+
+The last column is `0.80 × game score + 0.10 × token efficiency`, excluding the remaining 10% document component. The report's `competition_partial_score` already multiplies game score by 0.7 and is not used in this calculation. Official live-play and token scores average three runs of a version. One comparison does not establish a stable improvement or a causal effect of the allocation policy.
+
+[Recorded metrics](evaluation/v3.8/results.json) · [Runtime SHA-256 values](evaluation/v3.8/runtime_sha256.json) · [Five-Skill startup evidence](evaluation/v3.8/startup_verification.json)
+
+Raw events and transcripts are retained locally. The earlier V3.1 files remain available in [commit b21077b](https://github.com/Chlo7e/nanva_techarena_uk/tree/b21077ba7565074d3d44f42c6f607d4a89af0206/example_preliminary_structure).
+
+## Prepare the final submission
+
+**Status: code and written documents prepared; the team's English `presentation.mp4` is still pending.** The package is not ready for final upload until the real video is added and full validation passes. Do not use the empty video in `example_submission_structure/`.
+
+Start from a fresh `solution/` directory, copy the selected candidate, then add the team's video:
 
 ```bash
-uv run python -m career_sim_runner play --submission example_preliminary_structure
+cp -R example_preliminary_structure solution
+cp /path/to/your/presentation.mp4 solution/presentation.mp4
+uv run python -m career_sim_runner validate --submission solution
+zip -r nanva-v3.8.zip solution -x '*/.DS_Store' '*/__MACOSX/*'
 ```
 
-That command starts a model-backed game and incurs API usage. Read the strategy README before preparing a final submission; the required English presentation video is still absent.
+The ZIP must contain one top-level `solution/` directory. Include its manifest, README, both design documents, five Skills and the real English video of at most ten minutes. Keep experiment records, machine configuration and local launchers outside the ZIP. See the [candidate README](example_preliminary_structure/README.md) for video topics and local-play instructions.
 
-Submit the preliminary design on the official competition website: <https://techarena-uk.hydro.ac/>.
+## Official resources
 
-## Local experiment results
+- [Competition rules and scoring](https://techarena-career-sim.readthedocs.io/en/latest/competition-rules.html)
+- [Submission requirements](https://techarena-career-sim.readthedocs.io/en/latest/submission.html)
+- [Environment setup](https://techarena-career-sim.readthedocs.io/en/latest/quickstart.html)
+- [Competition website](https://techarena-uk.hydro.ac/)
 
-Six model-backed games have been run across successive candidates. The latest evaluated local candidate, **V3.1**, completed all **48 months**, reached **L6**, and achieved a **quantitative score of 68.95**.
-
-| Run ID (UTC) | Candidate | Months reached | Final level | Quantitative score | Outcome |
-| --- | --- | ---: | --- | ---: | --- |
-| 20261031T140046Z | Early three-Skill solution | 24 | L1 | 28.84 | Dismissed after a second weak half-year review |
-| 20261031T215047Z | Initial five-Skill candidate | 35 | L4 | 44.53 | Health reached zero |
-| 20261031T234400Z | V0 baseline | 48 | L5 | 64.96 | Completed |
-| 20261101T010927Z | V3, first run | 45 | L4 | 48.33 | Trust Crisis |
-| 20261101T023531Z | V3, mandatory five-Skill loading repaired | 36 | L4 | 43.42 | Trust Crisis |
-| 20261101T155132Z | V3.1, risk follow-through | 48 | L6 | 68.95 | Completed |
-
-Scores come from each run's `score_report.json`; the corresponding event records and transcripts are retained locally. The evaluated V3.1 candidate is now available in `example_preliminary_structure/`. Its run records confirm that all five Skills were loaded before the game and that every Energy action was followed by an observation before another Energy action.
-
-## Start with the official documentation
-
-The documentation is the complete and authoritative guide to the competition. Please read it before you start building:
-
-<div align="left">
-
-[![📖 TechArena Documentation](https://img.shields.io/badge/%F0%9F%93%96-TechArena_Documentation-555555?style=for-the-badge&logo=readthedocs&logoColor=white)](https://techarena-career-sim.readthedocs.io/en/latest/)
-
-</div>
-
-A good reading order is:
-
-1. **[Competition rules and fair play](https://techarena-career-sim.readthedocs.io/en/latest/competition-rules.html)** — the binding requirements, scoring, prohibited conduct, and invalid submissions.
-2. **[Quick start](https://techarena-career-sim.readthedocs.io/en/latest/quickstart.html)** — set up the project, run a game locally, and check your score.
-3. **[Submission requirements](https://techarena-career-sim.readthedocs.io/en/latest/submission.html)** — what to submit, in what structure, and how to validate it before you send it in.
-
-The docs also explain how to obtain your competition API key, the game handbook and rules, the MCP tools available to your agent, failure and endings, and the packages behind the simulation.
-
-## Questions
-
-If anything is still unclear after reading the documentation, reach out to us on Discord: <https://discord.gg/Ds4JC3gJjj>. We reply during working hours.
-
-Good luck, and have fun!
+This repository also retains the official participant runner and generic submission template. The selected strategy is the V3.8 directory linked above.

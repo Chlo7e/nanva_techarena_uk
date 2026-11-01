@@ -7,29 +7,34 @@ description: Use during quarterly resource planning or consequential delivery tr
 
 ## 1. When to use
 
-Use for quarterly resource planning, meaningful delivery trade-offs or changed bottleneck/gain evidence. Output is an intermediate contributor, not the default winner. Preserve productive judgement and technical growth under the shared P0–P4 contract.
+Use for stories and quarters: solve important problems, improve capability, deliver reliably, enable colleagues and make real contribution visible. Initiative is normal when a concrete P1 threat does not require protection; activity or a high-intensity label alone is not value.
 
 ## 2. Required observations and evidence
 
-Use current objective and official concern, actual options/effects and resources, prior confirmed gains and persistence, workload/recovery timing, remaining review/promotion opportunities and payoff horizon. Strong absolute statistics do not prove adequacy; missing gains do not establish hidden caps.
+Read options, career need, next opportunity, resources, workload/remedies and declared versus observed effects. Professional-sounding language does not prove preservation of Output, Network or trust; use actual feedback.
 
 ## 3. Decision procedure
 
-1. Identify the supported need. Delivery/visibility may address an Output shortfall; suitable learning or mentorship a capability concern; communication/relationships a collaboration concern; process correction or risk reduction a risk concern. These are comparison categories, not fixed answers or guaranteed remedies.
-2. Filter unavailable/unaffordable/rule-conflicting choices, capped pure recovery without another benefit, disproportionate risks and unattainable payoffs. Compare feasible Energy combinations and Main directions, including alternatives to key projects or high-intensity work.
-3. Compare useful incremental benefit, evidence, durability, total/opportunity cost, exposure until recovery and payoff before review/ending. Counting positive labels is insufficient. Skill/Network can enable advancement and also have ending value independent of Output. Survival and advancement preserve income/opportunities; Health, Dignity, wealth and risk control still matter when not urgent.
-4. Accept a worthwhile temporary cost when reserves, workload and reachable remedies support it; do not reject any resource loss automatically. Strong Output does not erase risk, and high Skill/Network need not deserve further investment when delivery is the evidenced shortfall. Compare work/recovery loops against alternatives.
+1. Apply plan-growth-and-promotion's P1 rules, scoped first-quarter allocation, terminal reservation and two-quarter investment plan. Delivery leads overall; purposeful learning and collaboration can receive dedicated investment despite less immediate Output. Neither a C grade nor unlike raw-statistic comparisons identify a bottleneck. Generic "helps promotion" is not a demonstrated level opportunity.
+2. Compare the window's covered and uncovered purposes, net gains/losses and foregone delivery from delay. Do not eliminate supporting choices at the first Output difference. Honour the remaining feasible allocation and genuine delivery commitments; credit only observed relevant components before releasing support capacity. Among routes meeting the same need, prefer useful reliable gains with acceptable timing and cost. Ordinary risk and resource costs remain acceptable outside P1 and required recovery.
+3. Use the following general distinctions, not event-answer mappings:
+   - Ownership: compare contribution, responsibility and total burden. Bounded effort differs from repeated overload or exhaustion; use staffing, delegation or reprioritisation only when offered.
+   - Engineering/learning: invest in capability, quality and reusable improvement that serve remaining opportunities. Compare adoption/rework costs and deadlines; novelty, familiarity or ease alone does not win.
+   - Collaboration: timely help, constructive challenge and cross-team work can create impact. Distinguish these from indefinite offloading or suppressing real issues. Public/private communication depends on work, audience and evidence, not universal politeness.
+   - Rest/boundaries: respect the terminal recovery reservation; otherwise compare further recovery with career opportunity when reserves are adequate. Non-urgent work may still be valuable; ordinary effort is not a completion threat. Declining low-value work can still be best.
+4. Apply the resource owner's budget/filters and the shared comparison procedure. Capped Dignity does not cancel useful Network/Output gains. Credible untried routes remain eligible; discount contradicted components. Except for the shared first-quarter learning allocation, action names alone do not determine the choice.
+5. Select the contribution and decisive trade-off; verify before further commitment. Stalled delivery or neglected supporting progress calls for revisiting mix, scope or timing, not repeating nominal gains.
 
 ## 4. Edge cases and limits
 
-Credible completion threats take precedence; coordinate with scoped performance correction rather than ignoring Health for a last-chance sprint. A direct burden cannot be justified by an unavailable remedy. During stories consider delivery, rework, realistic commitments and supported downstream consequences. Distinguish extra commitments from normal-hours replacement/resourced work. Use offered actions only; do not invent negotiation or support.
+Use offered choices and respect P0/P1; ambition does not justify hiding defects, leaking information or inventing support. Early Health/Dignity recovery stopping points are not minimum balances for work; the terminal goal follows its separate reservation. Skill/Network have advancement and ending value independently of Output.
 
-Follow shared endgame planning: preserve remaining opportunities at 43–45, then discount benefits that cannot arrive before ending. At 48 more Output needs a supported remaining contribution; compare immediate ending benefits and risk, not automatic Health maximisation. Later actions cannot change an issued review. No hidden thresholds, score weights, caps, decay or monthly Health penalties are assumed.
+Apply plan-growth-and-promotion's career-review/ending-score distinction to each component and its costs. An issued career result cannot be improved retroactively. Do not invent hidden formulas, caps or delayed rewards.
 
 ## 5. Verification and updates
 
-Retain one expected benefit and check official execution, immediate change and later durability through review-and-learn. Effort is not accumulated Output. If repetitions yield less useful observed gain, lower confidence and compare alternatives without inventing saturation, switching randomly or sacrificing survival to investigate.
+Verify components with review-and-learn: execution and paid costs do not confirm benefits. Update failed predictions, retain useful components and reconsider after relevant state changes. Neither repeated materials nor harder work is inherently superior.
 
 ## 6. Exit or transfer
 
-Return the route, decisive trade-off and next useful checkpoint to the joint plan. Reuse it until material evidence changes; yield to credible failure threats. Ordinary turns do not require a fresh full comparison or repeated explanation. Stop at the ending.
+Return the selected contribution, decisive trade-off and next useful checkpoint to the shared plan. Reuse the plan until material evidence changes. Ordinary turns do not require a fresh full comparison or repeated explanation; use the manifest's brief English notes and compact summary. Stop at the ending.

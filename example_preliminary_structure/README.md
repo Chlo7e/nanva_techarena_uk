@@ -1,17 +1,58 @@
-# Nanva Career Agent — V3.1 Risk Follow-Through Candidate
+# Nanva Career Agent — V3.8 Two-Quarter Investment
 
-This independent, unplayed V3.1 candidate makes targeted revisions to V3's risk follow-through and decision verification. It keeps the same five Skills, six-section organisation and JiuwenSwarm 0.2.4b3 single-agent mode. The shared P0–P4 contract remains in plan-growth-and-promotion.
+Team **nanva** submits five English Skills for one JiuwenSwarm **0.2.4b3** agent. The agent should create useful results, build capability and collaboration, pursue advancement, and respond to concrete threats without making comfortable resource balances its everyday goal.
 
-The strategy preserves advancement, productive choices and adaptive survival reserves. It requires an intervention or evidenced deferral for unresolved credible completion threats, fresh observation after each Energy action, and joint comparison of ordered Energy/Main alternatives. Confirmed incidents remain distinct from current warning tone; unexplained gain mismatches influence later comparisons. Mild warnings do not automatically force mitigation, and no threat category always wins. The V3 manifest and its context/token policy are unchanged.
+The manifest and five Skill bodies in this candidate are unchanged from the evaluated V3.8 runtime. This README and the two design documents were updated after the run to explain the final design and record observed results.
 
-The five Skills remain drive-sustained-output, manage-risk-and-energy, plan-growth-and-promotion, recover-performance and review-and-learn. The manifest and all five files must be installed together. Historical V3 run 20261101T023531Z loaded all five bodies and ended in Month 36 at L4, score 43.42; it is evidence for this revision, not a V3.1 result. V3.1 has not been played and its benefit remains unmeasured. A real English presentation.mp4 remains required for final competition submission; it is not required for local play and is not fabricated here. Experiment reports and outputs remain outside this directory.
+## How the Skills work together
 
-## Earlier V2 quality-only step
+| Skill | Owned decision |
+| --- | --- |
+| plan-growth-and-promotion | Shared P0–P4 priorities, investment windows, advancement and endgame timing |
+| manage-risk-and-energy | Risk escalation and exit, Health/Dignity policy, actual costs and legal execution |
+| drive-sustained-output | Compare useful contribution, learning and collaboration against costs and timing |
+| recover-performance | Diagnose weak feedback and change a failing corrective approach |
+| review-and-learn | Confirm effects, preserve unresolved concerns and update one compact summary |
 
-The V2 step changed Skill descriptions and grouped existing V1 content into when-to-use, required evidence, procedure, limits, verification and exit sections. At that V2 step, all V1 section bodies were retained verbatim, including the existing communication guidance; new summaries restated those rules without adding strategy or a token policy. V3 subsequently compresses that wording while preserving its decision rules. The quality effect is an unofficial judgement, not a measured official score or proof of runtime behaviour. More explicit organisation may also increase text length.
+Before `new_game`, the agent must call `skill_tool` for all five names and receive each full body. Descriptions do not count. Missing, failed, stale or incomplete returns block startup. Loaded content is reused; only missing content is reloaded after context loss.
 
-## Token-only layer
+## Decision approach
 
-This layer preserves V2's decision rules, caps, workload examples, risk protection and actual phase/action verification. It removes repeated explanations of the same rule, retains six navigable sections per Skill, and uses graduated context with a replace-in-place summary of about 120 words when sufficient. Ordinary narration should not duplicate action notes or restate the entire observation; consequential decisions retain the detail they need. Existing action-note limits remain soft and critical context may exceed the summary target.
+P0 enforces official rules and available actions. P1 handles evidenced threats and its explicit warning triggers. Ordinary advancement then uses consecutive two-quarter windows with an adjustable starting allocation of **3E delivery / 2E learning / 1E network**. Each quarter still has its own 3E budget; Energy cannot carry over. A small Output advantage must not repeatedly erase useful supporting investment.
 
-The successful baseline already read each Skill and the handbook only once and kept all action notes short. No repeated-read or long-note savings are claimed. Repeated surrounding narration and redundant instruction text remain possible efficiency targets; exact input-token attribution is unavailable. Runtime prompt assembly and accounting are unchanged. No survival, score or token-use improvement has been measured for V3.1.
+Only actual, relevant current-window gains can cover an unspent supporting need. Main and story actions have no invented Energy price. Count each benefit once; praise, high totals and future promises are not coverage. Keep an uncovered 2E action affordable in a real quarter, and revise infeasible allocations rather than creating catch-up debt.
+
+Quarter 1 includes one 2E Skill learning action, subject to P0/P1 and affordability. The remaining 1E prefers useful delivery before networking; this narrow exception does not become a recurring bundle. Confirmed execution completes the learning slot even if its gain is zero.
+
+Health and Dignity are assessed separately. In Months 1–42, routine recovery stops at 7, but recovery below 7 is not automatic and justified protection can exceed it. This is a team spending filter, not an official safety threshold. Months 43–48 reserve capacity to finish both resources at 10 when feasible: plan both budgets at Month 45 and close actual gaps at Month 48. Urgent danger still takes precedence. Never buy pure recovery at the public maximum, and retain useful components of compound actions when another component overflows.
+
+Persistent or severe risk warnings trigger targeted follow-through. Improvement requires executed mitigation and later relevant feedback; generic praise cannot clear trust risk or erase confirmed incidents. After every Energy action, confirm success and observe before selecting another action. Later actions cannot improve an already issued career review.
+
+The Skills use official tools and current-session evidence. No custom scripts, external reference files or event-answer tables are required. The manifest preserves concise action notes, progressive context and one replaced summary, while allowing necessary verification and critical history to exceed soft length targets.
+
+## Observed local result
+
+Run **20261101T215432Z** completed **48 months** at **L5**, with a game score of **71.17**. It used **57,470,364 total tokens**, or **1,197,299.25 per survived month**, giving token efficiency **72.10803/100** under the published rule. Game and token components contribute **64.146803/100** before document quality. All five complete Skill returns were verified before `new_game`.
+
+The ending report records Wealth 44, combined Health/Dignity 20, Skill 116, Network 46 and a Risk Control contribution of 8/10. Original V3.1's recorded comparison run scored 68.95 at L6 and used fewer tokens. V3.8's higher game result therefore does not imply better promotion or token efficiency. These are individual local runs, not official three-run averages or proof of a generally optimal policy.
+
+## Run and package
+
+From the official participation repository with the pinned environment configured:
+
+```bash
+uv run python -m career_sim_runner play --submission example_preliminary_structure
+```
+
+This starts a real model-backed game and incurs API usage. Local play may omit the video. Final submission may not.
+
+Copy this directory to a fresh `solution/`, add the team's real English `presentation.mp4`, then run:
+
+```bash
+uv run python -m career_sim_runner validate --submission solution
+zip -r nanva-v3.8.zip solution -x '*/.DS_Store' '*/__MACOSX/*'
+```
+
+**The video is currently pending.** It must be at most ten minutes at original playback speed and answer, in order: Skill design reasoning; an earlier log finding and subsequent change; why scripts/references were or were not used; generality and robustness; and the relationship between the agent and its Skills. All submitted material must be English.
+
+The ZIP contains one top-level `solution/` with `manifest.json`, `README.md`, `presentation.mp4`, both `design/` documents and all five Skill directories. Do not include raw run logs, databases, credentials or local parallel-run launchers. The official submission requirements remain authoritative.

@@ -1,0 +1,12 @@
+{
+  "candidate_directory": "example_preliminary_structure",
+  "runtime_files": {
+    "manifest.json": "85fdc79ca2304e889a010b075ef65599696919f557457e9155fff7b32a364bf2",
+    "skills/manage-risk-and-energy/SKILL.md": "65b51385271835a31ca90f8313ad4613231e21686ddea2cd514df65064e189b9",
+    "skills/plan-growth-and-promotion/SKILL.md": "76780d0740cb37ceed67b3ea13115d79255235cc2b14e851be50e082e05cd644",
+    "skills/review-and-learn/SKILL.md": "ff2c7b02c81e6961021e4618bd5f53a9d783d7adc8855286e09970f8cb22e26b",
+    "skills/drive-sustained-output/SKILL.md": "243742ee2aaea258f6c01a7a86dd80cb1ad58db28c3833a36e84031801ed1d90",
+    "skills/recover-performance/SKILL.md": "8ebdf7f222367a5350ce697b51ddd906e06f57cbd50a08884ce149a02d067a45"
+  },
+  "scope": "Manifest and all five Skills are byte-identical to the evaluated V3.8 candidate. README and design documents were updated after the run."
+}

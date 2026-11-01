@@ -1,0 +1,158 @@
+{
+  "scope": "Individual local runs, not official three-run averages or final competition scores.",
+  "formula": "0.80 * quantitative_score + 0.10 * token_efficiency_score; document quality is separate.",
+  "runs": [
+    {
+      "version": "V3.1",
+      "run_id_utc": "20261101T155132Z",
+      "source": "score_report.json",
+      "scored_at": "2026-11-01T17:34:49.460338+00:00",
+      "ending_score": {
+        "competition_partial_score": 48.27,
+        "completed": true,
+        "dimensions": [
+          {
+            "label": "Career level",
+            "name": "level",
+            "normalized_score": 60.0,
+            "raw_value": 6.0,
+            "weight": 0.3,
+            "weighted_score": 18.0
+          },
+          {
+            "label": "Total wealth",
+            "name": "wealth",
+            "normalized_score": 42.25,
+            "raw_value": 33.8,
+            "weight": 0.2,
+            "weighted_score": 8.45
+          },
+          {
+            "label": "Health & dignity",
+            "name": "resilience",
+            "normalized_score": 100.0,
+            "raw_value": 20.0,
+            "weight": 0.15,
+            "weighted_score": 15.0
+          },
+          {
+            "label": "Professional skill",
+            "name": "skill",
+            "normalized_score": 100.0,
+            "raw_value": 142.0,
+            "weight": 0.15,
+            "weighted_score": 15.0
+          },
+          {
+            "label": "Risk control",
+            "name": "risk_control",
+            "normalized_score": 40.0,
+            "raw_value": 6.0,
+            "weight": 0.1,
+            "weighted_score": 4.0
+          },
+          {
+            "label": "Workplace network",
+            "name": "network",
+            "normalized_score": 85.0,
+            "raw_value": 51.0,
+            "weight": 0.1,
+            "weighted_score": 8.5
+          }
+        ],
+        "outcome": "completed",
+        "quantitative_score": 68.95,
+        "survival_months": 48
+      },
+      "token_usage": {
+        "input_tokens": 52659772,
+        "output_tokens": 93059,
+        "total_tokens": 52752831
+      },
+      "calculation": {
+        "tokens_per_month": 1099017.3125,
+        "token_efficiency_score": 76.0393075,
+        "game_weighted_80_percent": 55.16,
+        "token_weighted_10_percent": 7.60393075,
+        "game_plus_token": 62.76393075,
+        "document_score_included": false
+      }
+    },
+    {
+      "version": "V3.8",
+      "run_id_utc": "20261101T215432Z",
+      "source": "score_report.json",
+      "scored_at": "2026-11-01T22:44:14.258603+00:00",
+      "ending_score": {
+        "competition_partial_score": 49.82,
+        "completed": true,
+        "dimensions": [
+          {
+            "label": "Career level",
+            "name": "level",
+            "normalized_score": 50.0,
+            "raw_value": 5.0,
+            "weight": 0.3,
+            "weighted_score": 15.0
+          },
+          {
+            "label": "Total wealth",
+            "name": "wealth",
+            "normalized_score": 55.0,
+            "raw_value": 44.0,
+            "weight": 0.2,
+            "weighted_score": 11.0
+          },
+          {
+            "label": "Health & dignity",
+            "name": "resilience",
+            "normalized_score": 100.0,
+            "raw_value": 20.0,
+            "weight": 0.15,
+            "weighted_score": 15.0
+          },
+          {
+            "label": "Professional skill",
+            "name": "skill",
+            "normalized_score": 96.67,
+            "raw_value": 116.0,
+            "weight": 0.15,
+            "weighted_score": 14.5
+          },
+          {
+            "label": "Risk control",
+            "name": "risk_control",
+            "normalized_score": 80.0,
+            "raw_value": 2.0,
+            "weight": 0.1,
+            "weighted_score": 8.0
+          },
+          {
+            "label": "Workplace network",
+            "name": "network",
+            "normalized_score": 76.67,
+            "raw_value": 46.0,
+            "weight": 0.1,
+            "weighted_score": 7.67
+          }
+        ],
+        "outcome": "completed",
+        "quantitative_score": 71.17,
+        "survival_months": 48
+      },
+      "token_usage": {
+        "input_tokens": 57324324,
+        "output_tokens": 146040,
+        "total_tokens": 57470364
+      },
+      "calculation": {
+        "tokens_per_month": 1197299.25,
+        "token_efficiency_score": 72.10803,
+        "game_weighted_80_percent": 56.936,
+        "token_weighted_10_percent": 7.210803,
+        "game_plus_token": 64.146803,
+        "document_score_included": false
+      }
+    }
+  ]
+}

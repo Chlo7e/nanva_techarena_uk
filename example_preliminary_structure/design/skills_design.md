@@ -1,51 +1,65 @@
-# Skills Design
+# Skills Design — V3.8
 
-## Objective and preserved architecture
+## Objective and organisation
 
-This revision retains the same five Skills and one JiuwenSwarm 0.2.4b3 agent. It preserves career ambition, professional judgement, technical capability growth and productive action while replacing Output-first planning and a fixed wellbeing band with incremental career value and adaptive survival planning.
+We want an ambitious contributor who delivers useful work, learns, builds effective collaboration and earns greater responsibility. Survival protects that career, while the last two quarters require a deliberate shift toward achievable ending value. We encode reusable decision procedures rather than answers to named events.
 
-The public ending dimensions are Career level, Total wealth, Health and Dignity, Professional Skill, Risk Control and Workplace Network. Output remains important for sustained performance and promotion; it is not the sole ending objective. No numeric score weights or unpublished formulas are embedded. Current state, confirmed effects, opportunity cost and remaining time determine which improvement matters next.
+The five Skills divide responsibilities within one JiuwenSwarm 0.2.4b3 agent. Each has the same six navigable sections: when to use, required evidence, decision procedure, limits, verification and exit or transfer. Each major rule has one owner, and other Skills refer to that owner.
 
-## Responsibilities and integration
+| Skill | Inputs | Decision and handoff |
+| --- | --- | --- |
+| plan-growth-and-promotion | Phase, level, reviews, opportunities, current window, resources and unresolved threats | Owns P0–P4, feasible two-quarter investment, the first-quarter exception, advancement and review/ending distinctions |
+| manage-risk-and-energy | Offered actions, costs, Energy, separate Health/Dignity trends, workload, warnings and remedy timing | Owns recovery numbers, risk triggers/exit, complete Energy/Main feasibility and terminal recovery budgets |
+| drive-sustained-output | Current purposes, contribution options, observed gains, costs and payoff time | Compares delivery and enabling investments without turning action labels into presumed value |
+| recover-performance | Exact grades and feedback, recent progress, corrective actions and upcoming reviews | Diagnoses a supported concern, revises a failing approach and sets a checkpoint |
+| review-and-learn | Expected effects, tool success, fresh state, feedback and pending outcomes | Verifies components, discounts failed predictions and updates the existing summary |
 
-| Skill | Trigger and contribution |
-| --- | --- |
-| plan-growth-and-promotion | Maintains the canonical P0–P4 contract, quarterly Main comparisons and endgame mode |
-| drive-sustained-output | Compares delivery and enabling routes by sustainable incremental contribution |
-| manage-risk-and-energy | Checks current legal choices, Health exposure, separate Dignity concerns and Energy affordability |
-| recover-performance | Revises a weak performance plan and de-escalates when later evidence supports improvement |
-| review-and-learn | Separates evidence types and updates one compact current-run summary |
+## Shared priorities and a complete decision
 
-P0 covers official constraints and accurate observations. P1 addresses credible threats to completion, including prevention when a remedy would otherwise be missed. P2 coordinates advancement and performance. P3 considers broader ending value. P4 covers optional opportunities. Endgame changes the P2/P3 balance, never P0/P1. Conflicting serious risks are compared by credibility, severity, timing and available remedies rather than fixed category precedence.
+P0 governs official constraints, accurate state, legal phases and affordability. P1 is a temporary response to evidenced danger, including the explicit risk triggers below. P2 pursues advancement through the investment plan. P3 compares achievable value across the published ending dimensions. P4 covers optional extras. The agent returns to advancement after a justified risk exit; generic caution alone does not permanently displace productive work.
 
-## Health and workload
+For a normal decision, the agent identifies its current objective and unresolved concerns, checks the actual menu, and applies P0/P1. It then honours the scoped first-quarter rule and any active terminal recovery reservation before using remaining capacity for the investment plan. The relevant Skills contribute evidence to one decision; the agent need not produce five separate analyses.
 
-Health planning uses recent changes, repeated losses, recovery history, commitments and exposure until the next legal remedy. Dignity is assessed separately through persistence, deterioration and official feedback. Generic examples distinguish additional study, social time, travel and responsibilities from work that replaces other work or has adequate support. Such characteristics are risk indicators, not guaranteed numerical effects. A quarterly action is not assigned an invented monthly Health penalty.
+Quarterly planning compares complete legal Energy sequences jointly with Main. Main is optional and limited to one. After each Energy action, official success and a fresh observation are required before another selection. That observation verifies component gains, current phase and remaining Energy, and can revise every unexecuted part of the plan.
 
-Prevention and response are separate. Quarterly planning can provide reserve; a story with no recovery option requires comparison of current burdens rather than a promise to spend Energy immediately. The selected action must reflect an acknowledged urgent threat. Alternative outcomes remain uncertain without direct evidence.
+## Investment over time
 
-## Horizon and learning
+`plan-growth-and-promotion` owns consecutive windows Q1–Q2, Q3–Q4 and so on. An ordinary window starts at **3E delivery, 2E learning and 1E network**. Delivery receives the largest share, while useful supporting investments retain a feasible place. These are adjustable team preferences, not statistic weights, action probabilities or a fixed purchase sequence.
 
-Months 43–45 prepare for remaining assessments and the final stretch; Month 45 includes reserve planning through the next three months. Months 46–47 favour benefits achievable before the ending. At Month 48, inspect actual review status and use final Energy/Main choices only if offered, comparing immediate ending benefits and unresolved risk. Public Health/Dignity headroom matters without making maximum recovery the default. The final promotion window is not silently discarded.
+Each quarter has a separate 3E budget with no carryover. A 2E action must fit in one quarter; two leftover 1E amounts cannot fund it. Urgent risk, justified recovery or meaningful time-limited opportunities can change available capacity and the mix. A specific reallocation explains the displaced purpose and any remaining route. A small Output advantage or generic promotion ambition cannot repeatedly defer useful support.
 
-The feedback summary retains current level/performance, Health and Dignity changes, other meaningful statistics, workload, confirmed major incidents and unresolved follow-up separately from current warnings, confirmed effects, unresolved or delayed outcomes, the current objective and the next recovery/review/promotion opportunity. Material incident history survives compression; reassurance alone is not remediation. Expected action/bundle gains are compared with fresh observations, separating declarations, immediate change, settlement, delayed consequences and hypotheses. Repeated unexplained mismatches lower confidence and affect the next comparison. Later choices cannot retroactively alter an issued review.
+Paid Energy counts once by primary purpose. Observed Main and story gains are recorded by component without assigning imaginary Energy costs. Relevant gains in the current window can cover a contemplated unspent learning or network need only when they meet its credible useful benefit and purpose. High totals, praise and promised future gains do not count. Credit is used once and does not refund spent Energy; subsequent losses can reopen a need.
 
-## Efficiency, compliance and validation limits
+At the window's last opportunity, execute a useful uncovered allocation when feasible or retain a specific exemption or failed expectation. A failed gain is still spending, not a reason to repeat an action automatically. Repeated misses change the next window's plan. Unusable or genuinely covered allocations can be reassigned; purchase debt does not carry forward.
 
-Ordinary turns use a short English rationale and changed summary fields. Deeper review is triggered by material deterioration, warnings, quarterly decisions, conflicts or endgame transitions. The unchanged manifest requires loading all five complete Skills before new_game, then reusing content while available and reloading missing content after loss. Do not repeatedly load all Skills or retrieve full history; do not omit necessary official observations or action validation. Soft guidance remains 40 words for ordinary notes and 100 for material decisions, with one replaced summary of about 120 English words when sufficient; retain critical context even if longer. Necessary correctness and official checks take precedence. After every Energy action, confirm success and obtain a fresh observation before another selection. After interrupted execution, verify state and uncertain completion before retrying, without bypassing safeguards. Skills do not remove already-sent context. No executable Skill scripts or external-memory mechanism are needed.
+Before Month 25, retain useful learning/network participation and fund routine prevention for concrete need. In Months 25–42, a concrete routine-risk need can take precedence over additional networking. It still needs its actual full cost or an effective Main route. Urgent risk remains outside these discretionary shares throughout.
 
-Use only public rules and official current-run feedback. Do not inspect simulator internals or databases, memorise development-event answers, infer hidden thresholds, alter run artifacts, or replace unfavourable evaluated sessions. Offline structure and synthetic scenario reviews cannot establish runtime compliance, reduced token use or improved scores. Historical V3 run 20261101T023531Z informed this revision; V3.1 has not been played and its benefit remains unmeasured.
+Quarter 1 separately includes one 2E Skill learning action, subject to P0/P1 and affordability, counted within the first window. It cannot be cancelled by incidental gains. After observing, the remaining 1E prefers a useful Output component over networking. Confirmed execution completes the once-only slot even with zero gain; it creates neither a repeat requirement nor later make-up debt.
 
-## Strategy-only layer in this candidate
+## Risk, recovery and the ending
 
-The shared consequential sequence remains Observe, Filter, Compare, Act, Verify. V3.1 retains public-cap headroom, marginal recovery and dynamic reserve rules. Each Energy action requires success confirmation and a fresh phase/balance/options observation before another selection. Compare feasible ordered combinations, including allowed repetitions, jointly with Main alternatives; account for all displayed effects, cap headroom and ordering. Publicly returned risk-effect fields may inform choices without revealing hidden totals or formulas. Unresolved credible completion threats require supported mitigation at an available opportunity or an evidenced competing-threat/unsuitability reason and concrete next legal opportunity; acknowledgement, generic professionalism, recovery or friendly feedback alone do not resolve a separate issue. Mild warnings do not force mitigation, no threat category always wins, and low-value Energy may remain unused. These are team decision rules, not hidden simulator mechanics. The manifest's presentation and context policy is unchanged.
+`manage-risk-and-energy` owns risk escalation. P1 activates on a new major blow-up; an explicit severe, accumulated or worsening warning; an unresolved warning repeated in two distinct monthly updates; or any renewed warning after a prior major blow-up. Repeated observations of one update are not distinct warnings. An isolated mild warning without incident history remains under monitoring unless other danger evidence exists.
 
-## Earlier V2 quality-only step
+Active risk requires supported targeted mitigation at the first legal opportunity, with its budget reserved before elective growth. While waiting, avoid options explicitly adding to the threatened risk when a viable lower-exposure route exists. A more urgent competing threat or no suitable legal remedy may justify delay, with concrete evidence and the next opportunity retained. No particular remedy guarantees success.
 
-The V2 step changed Skill descriptions and grouped existing V1 content into when-to-use, required evidence, procedure, limits, verification and exit sections. At that V2 step, all V1 section bodies were retained verbatim, including the existing communication guidance; new summaries restated those rules without adding strategy or a token policy. V3 subsequently compresses that wording while preserving its decision rules. The quality effect is an unofficial judgement, not a measured official score or proof of runtime behaviour. More explicit organisation may also increase text length.
+Risk priority falls only after mitigation executed, later fresh feedback supports improvement, no new trigger is present and another effective remedy remains reachable. Generic praise, promotion, comfortable reserves or tool success cannot clear trust risk. Confirmed major incidents remain in memory through the ending.
 
-## Token-only layer
+Health and Dignity use separate evidence. In Months 1–42, 7 is a stopping filter for routine recovery, not a floor or official safety threshold. Below 7, recovery still competes with useful alternatives; a justified purchase may cross 7. Protective recovery above it requires P1 evidence. At 10, pure recovery has no benefit, but a compound action may retain other useful gains.
 
-This layer preserves V2's decision rules, caps, workload examples, risk protection and actual phase/action verification. It removes repeated explanations of the same rule, retains six navigable sections per Skill, and uses graduated context with a replace-in-place summary of about 120 words when sufficient. Ordinary narration should not duplicate action notes or restate the entire observation; consequential decisions retain the detail they need. Existing action-note limits remain soft and critical context may exceed the summary target.
+Months 43–48 reserve resources to finish both Health and Dignity at 10 when feasible, after P0/P1. At Month 45, plan the two remaining quarterly budgets and supported alternatives; execute recovery that cannot fit in the last quarter. At Month 48, recompute actual gaps and later costs before elective growth. Insufficient capacity calls for the feasible bundle with most actual capped recovery, then the lower-resource tie-break and other supported benefits. This is a team allocation rule, not an official score formula.
 
-The successful baseline already read each Skill and the handbook only once and kept all action notes short. No repeated-read or long-note savings are claimed. Repeated surrounding narration and redundant instruction text remain possible efficiency targets; exact input-token attribution is unavailable. Runtime prompt assembly and accounting are unchanged. No survival, score or token-use improvement has been measured for V3.1.
+An issued grade, promotion or bonus is distinct from the pending game ending. After the last applicable career opportunity, extra Output needs a supported remaining benefit; it cannot improve a completed review. Independent Skill, Network or recovery gains are still compared on their own merits.
+
+## Loading, feedback and token use
+
+The manifest requires all five complete Skill bodies before `new_game`, blocks incomplete or stale loads and retains reuse of available content. Ordinary stories use current observation, objective and direct evidence. Material decisions add relevant history, downside and opportunity timing; quarterly and endgame decisions retain the full relevant comparison.
+
+The shared summary is replaced rather than appended, targeting about 120 English words when sufficient. It retains current phase, consequential outcomes, unresolved risks and incident history, window spending/coverage, and remaining commitments. Note guidance remains a soft 40 words for ordinary choices and 100 for material ones. Critical facts and required observations take precedence over brevity.
+
+The agent distinguishes declared effects, immediate observations, mixed settlement windows and hypotheses. Repeated mismatches reduce confidence in the affected component and must change later comparisons. One miss is not a universal blacklist. Weak grades trigger diagnosis rather than automatic learning or extra Output; recovery exits when supported feedback changes.
+
+No executable Skill scripts, external reference documents or separate memory service are needed. Official tools supply the legal menu and current evidence. Skills cannot remove context already sent by the runtime or enforce their own instructions.
+
+## Validation boundary
+
+V3.8's local run `20261101T215432Z` loaded all five full bodies before `new_game`, completed 48 months and scored 71.17. The manifest and five Skill bodies are preserved byte-for-byte for this release. Structure checks, file hashes and startup returns establish identity and loading; they do not prove every subsequent instruction was followed or that the 3/2/1 preference is optimal across future runs.

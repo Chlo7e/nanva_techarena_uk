@@ -7,27 +7,27 @@ description: Use after weak grades, capability/dismissal warnings or a failing c
 
 ## 1. When to use
 
-Activate after weak grades, explicit capability/dismissal warnings or a failing corrective plan. Reassess after B or better, promotion or confirmed improvement. Poor performance is a conditional risk, not a permanent Output sprint: recovery serves P2; credible dismissal enters P1 alongside other completion threats.
+Use after weak grades, capability/dismissal warnings or a failing advancement plan. Restore progress toward the next opportunity; dismissal meeting the shared danger test enters P1.
 
 ## 2. Required observations and evidence
 
-Retain grade, exact concern and likely scope; current resources, warnings and phase; previous corrective measure, actual progress and next review/feedback opportunity. Reassuring tone does not cancel a weak grade, and Output is not automatically its cause. Do not infer a dismissal counter.
+Keep exact feedback/grade, level, recent multidimensional progress, resources, warnings and corrective outcomes. Distinguish delivery, capability, collaboration and risk. Neither every C means insufficient Output nor high raw Skill proves adequacy. Reassuring tone does not cancel a weak grade; hidden weights/counters remain unknown.
 
 ## 3. Decision procedure
 
-1. Preserve the reported problem and failed expectation. Distinguish delivery, capability, collaboration and risk concerns from unsupported hypotheses.
-2. Compare available measures: delivery/visibility, learning/mentorship, communication/relationships, or process/risk correction as appropriate. These are general categories, not fixed mappings or guarantees.
-3. Choose a feasible change in action mix, timing, delivery or preservation of gains and set a meaningful checkpoint. Keep a useful existing action when evidence supports it; changing its rationale alone is not correction.
-4. Begin at the next legal opportunity and prepare before the public six-month review. Verify whether the grade has already been issued; later actions cannot repair it retroactively. Retain achievable promotion opportunities without assuming a formula.
+1. State the supported concern and failed expectation. Broad feedback retains multiple relevant dimensions. Choose useful correction from observed progress and offered actions without needing the hidden formula.
+2. Compare delivery/visibility, capability, mentorship/collaboration, scope/process and risk repair within the shared investment plan. Specific feedback and actual progress can justify changing the discretionary mix; there is no blanket Output veto on learning, networking or prevention. Preserve the first-quarter requirement, active P1 and terminal reservation. A concrete reachable level opportunity needs evidence; a weak grade alone does not prescribe more of one action.
+3. Change mix, timing, delivery or preservation of gains and set a checkpoint. Retain existing actions for supported remaining benefits; repeating an ineffective action under a new rationale is not correction. Discount contradicted components and compare credible alternatives.
+4. Start at the next legal opportunity before the six-month review; later choices cannot repair issued grades. Failed correction or stalled promotion requires reassessing diagnosis and contribution, not automatically more of the same work or recovery.
 
 ## 4. Edge cases and limits
 
-Compare dismissal with Health, Dignity, workload and other threats by urgency, severity and remaining remedies; no category automatically wins. A last-chance review does not justify dying first, nor does a healthy reserve automatically need more recovery. Use dynamic reserves, not a fixed band. In the endgame apply the shared payoff policy without overruling P0/P1.
+Compare credible dismissal and other P1 threats by urgency, severity and remedies. Ordinary work costs alone do not justify defense; early recovery stopping points are not minimum balances; the terminal goal retains its separate reservation. Respect actual remaining opportunities, without promotion guarantees.
 
 ## 5. Verification and updates
 
-At the checkpoint compare official feedback and sustained progress with the original concern. Distinguish provisional action gains from a satisfactory assessment. Diagnose a failed correction before changing course; one favourable spike is not recovery.
+Compare the original concern with sustained change and official feedback. Tool success or one favourable spike is not recovery. Retain independently useful components without claiming the original problem solved.
 
 ## 6. Exit or transfer
 
-After stronger grade, promotion or confirmed relevant improvement, reassess rather than prolong aggressive recovery automatically. End/de-escalate a genuinely resolved concern and return to advancement or ending value. Promotion does not clear unrelated warnings; retain only specific unresolved concerns and checkpoints. An old C must not dominate indefinitely. Reopen after relevant renewed deterioration. Store the concern, changed tactic, actual progress and next checkpoint in the shared summary, not a repeated full diagnosis. Stop at the official ending.
+Reassess after stronger feedback, promotion or relevant improvement. Retire resolved performance overrides and resume the shared plan; risk overrides require manage-risk-and-energy's exit evidence, and terminal recovery remains reserved. Store concern, tactic, progress and checkpoint in the shared summary. Reopen on deterioration; stop at ending.
