@@ -7,7 +7,7 @@ Your job is to design the Skills that guide the agent. This repository contains 
 
 ## Nanva strategy
 
-The current strategy lives in [`example_preliminary_structure/`](example_preliminary_structure/README.md). It prioritises sustained Output, uses explicit P0–P4 conflict rules, and normally accepts Health and Dignity around 2–3 as a chosen risk policy, not a known safe threshold. The manifest, five Skills and design documents are maintained together.
+The current strategy lives in [`example_preliminary_structure/`](example_preliminary_structure/README.md). It uses explicit P0–P4 conflict rules to balance immediate survival, career advancement and final scoring, with dynamic Health reserves and separate Dignity checks. The manifest, five Skills and design documents are maintained together.
 
 This directory also includes the documents needed for local loading without a presentation video. After the official environment is configured, an intentionally started game can use:
 
@@ -15,9 +15,24 @@ This directory also includes the documents needed for local loading without a pr
 uv run python -m career_sim_runner play --submission example_preliminary_structure
 ```
 
-That command starts a model-backed game and incurs API usage. No game was run to validate this revision. Read the strategy README before preparing a final submission; the required English presentation video is still absent.
+That command starts a model-backed game and incurs API usage. Read the strategy README before preparing a final submission; the required English presentation video is still absent.
 
 Submit the preliminary design on the official competition website: <https://techarena-uk.hydro.ac/>.
+
+## Local experiment results
+
+Six model-backed games have been run across successive candidates. The latest evaluated local candidate, **V3.1**, completed all **48 months**, reached **L6**, and achieved a **quantitative score of 68.95**.
+
+| Run ID (UTC) | Candidate | Months reached | Final level | Quantitative score | Outcome |
+| --- | --- | ---: | --- | ---: | --- |
+| 20261031T140046Z | Early three-Skill solution | 24 | L1 | 28.84 | Dismissed after a second weak half-year review |
+| 20261031T215047Z | Initial five-Skill candidate | 35 | L4 | 44.53 | Health reached zero |
+| 20261031T234400Z | V0 baseline | 48 | L5 | 64.96 | Completed |
+| 20261101T010927Z | V3, first run | 45 | L4 | 48.33 | Trust Crisis |
+| 20261101T023531Z | V3, mandatory five-Skill loading repaired | 36 | L4 | 43.42 | Trust Crisis |
+| 20261101T155132Z | V3.1, risk follow-through | 48 | L6 | 68.95 | Completed |
+
+Scores come from each run's `score_report.json`; the corresponding event records and transcripts are retained locally. V3.1 is a separate local candidate and has not yet been merged into this repository. Its run records confirm that all five Skills were loaded before the game and that every Energy action was followed by an observation before another Energy action.
 
 ## Start with the official documentation
 
