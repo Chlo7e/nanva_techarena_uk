@@ -1,25 +1,17 @@
-# Nanva Career Agent — Score-Aware Candidate
+# Nanva Career Agent — V3.1 Risk Follow-Through Candidate
 
-This is a separate candidate revision of the existing five-Skill agent. It preserves JiuwenSwarm 0.2.4b3 single-agent compatibility and the five existing Skill names. It has not been evaluated in a new real game.
+This independent, unplayed V3.1 candidate makes targeted revisions to V3's risk follow-through and decision verification. It keeps the same five Skills, six-section organisation and JiuwenSwarm 0.2.4b3 single-agent mode. The shared P0–P4 contract remains in plan-growth-and-promotion.
 
-## Strategy
+The strategy preserves advancement, productive choices and adaptive survival reserves. It requires an intervention or evidenced deferral for unresolved credible completion threats, fresh observation after each Energy action, and joint comparison of ordered Energy/Main alternatives. Confirmed incidents remain distinct from current warning tone; unexplained gain mismatches influence later comparisons. Mild warnings do not automatically force mitigation, and no threat category always wins. The V3 manifest and its context/token policy are unchanged.
 
-Use P0 official constraints and accurate observations; P1 credible threats to completion; P2 advancement and performance; P3 incremental ending value; P4 optional development. The canonical contract and Months 43–48 endgame policy are in plan-growth-and-promotion. Output supports career outcomes rather than dominating every decision. Use dynamic Health reserves and separate Dignity reasoning, conditional performance recovery and current-run effect verification.
+The five Skills remain drive-sustained-output, manage-risk-and-energy, plan-growth-and-promotion, recover-performance and review-and-learn. The manifest and all five files must be installed together. Historical V3 run 20261101T023531Z loaded all five bodies and ended in Month 36 at L4, score 43.42; it is evidence for this revision, not a V3.1 result. V3.1 has not been played and its benefit remains unmeasured. A real English presentation.mp4 remains required for final competition submission; it is not required for local play and is not fabricated here. Experiment reports and outputs remain outside this directory.
 
-| Skill | Responsibility |
-| --- | --- |
-| plan-growth-and-promotion | Shared priorities, quarterly Main selection, reviews, promotion and horizon |
-| drive-sustained-output | Productive routes and sustainable incremental benefit |
-| manage-risk-and-energy | Story choices, workload costs, prevention, urgent response and Energy execution |
-| recover-performance | Evidence-based correction and timely de-escalation |
-| review-and-learn | Accurate effects, unresolved issues and one compact session summary |
+## Earlier V2 quality-only step
 
-These are one agent's responsibilities, not separate agents or five compulsory analyses per turn. All execution uses currently available official MCP choices. Follow the manifest's soft note/summary lengths, reuse fresh official observations where permitted, and verify uncertain action completion before retrying after interruption. Necessary verification takes precedence over brevity.
+The V2 step changed Skill descriptions and grouped existing V1 content into when-to-use, required evidence, procedure, limits, verification and exit sections. At that V2 step, all V1 section bodies were retained verbatim, including the existing communication guidance; new summaries restated those rules without adding strategy or a token policy. V3 subsequently compresses that wording while preserving its decision rules. The quality effect is an unofficial judgement, not a measured official score or proof of runtime behaviour. More explicit organisation may also increase text length.
 
-This directory documents the current strategy; earlier repository overviews describing Output-first planning or a fixed Health/Dignity band are superseded by this revision.
+## Token-only layer
 
-## Local evaluation and final packaging
+This layer preserves V2's decision rules, caps, workload examples, risk protection and actual phase/action verification. It removes repeated explanations of the same rule, retains six navigable sections per Skill, and uses graduated context with a replace-in-place summary of about 120 words when sufficient. Ordinary narration should not duplicate action notes or restate the entire observation; consequential decisions retain the detail they need. Existing action-note limits remain soft and critical context may exceed the summary target.
 
-From the official participation repository, the supported invocation is `uv run python -m career_sim_runner play --submission <absolute-path-to-this-solution-directory>`. Running it starts a real game and uses model API credit; this revision did not execute it. Use the pinned JiuwenSwarm environment and existing official configuration.
-
-The candidate includes the local-play documents and five Skills. A real English presentation.mp4 is still required for the final submission; no placeholder is included. Final packaging must contain only the required top-level solution deliverables, never experiment logs, databases or revision reports. See the official submission documentation.
+The successful baseline already read each Skill and the handbook only once and kept all action notes short. No repeated-read or long-note savings are claimed. Repeated surrounding narration and redundant instruction text remain possible efficiency targets; exact input-token attribution is unavailable. Runtime prompt assembly and accounting are unchanged. No survival, score or token-use improvement has been measured for V3.1.

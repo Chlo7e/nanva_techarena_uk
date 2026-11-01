@@ -32,7 +32,7 @@ Six model-backed games have been run across successive candidates. The latest ev
 | 20261101T023531Z | V3, mandatory five-Skill loading repaired | 36 | L4 | 43.42 | Trust Crisis |
 | 20261101T155132Z | V3.1, risk follow-through | 48 | L6 | 68.95 | Completed |
 
-Scores come from each run's `score_report.json`; the corresponding event records and transcripts are retained locally. V3.1 is a separate local candidate and has not yet been merged into this repository. Its run records confirm that all five Skills were loaded before the game and that every Energy action was followed by an observation before another Energy action.
+Scores come from each run's `score_report.json`; the corresponding event records and transcripts are retained locally. The evaluated V3.1 candidate is now available in `example_preliminary_structure/`. Its run records confirm that all five Skills were loaded before the game and that every Energy action was followed by an observation before another Energy action.
 
 ## Start with the official documentation
 

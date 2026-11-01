@@ -1,32 +1,35 @@
 ---
 name: drive-sustained-output
-description: Compare sustainable delivery and enabling investments as contributors to career advancement and published ending outcomes, using incremental value rather than an Output-first rule.
+description: Use during quarterly resource planning or consequential delivery trade-offs to compare Output, enabling investments and risk reduction by supported incremental career benefit.
 ---
 
 # Drive Sustained Output
 
-## Productive contribution within the shared priorities
+## 1. When to use
 
-Follow the shared P0–P4 contract in plan-growth-and-promotion. Output is an important intermediate objective, not the default winner. Compare productive judgement and technical growth by their contribution to survival, promotion, income and published ending dimensions. Use manage-risk-and-energy for dynamic Health planning.
+Use for quarterly resource planning, meaningful delivery trade-offs or changed bottleneck/gain evidence. Output is an intermediate contributor, not the default winner. Preserve productive judgement and technical growth under the shared P0–P4 contract.
 
-## Compare useful routes
+## 2. Required observations and evidence
 
-Before quarterly spending, compare feasible Energy combinations and Main directions using current availability. Consider direct delivery, report preparation, reporting or showcasing results, resources, mentorship, relationships, rotation and risk reduction as relevant. A key project or high-intensity work is not automatically best because it lists several positive effects.
+Use current objective and official concern, actual options/effects and resources, prior confirmed gains and persistence, workload/recovery timing, remaining review/promotion opportunities and payoff horizon. Strong absolute statistics do not prove adequacy; missing gains do not establish hidden caps.
 
-Ask which choice adds useful value from the current state: the evidenced bottleneck it addresses, observable benefit, durability, timing before a review or ending, and opportunity cost. Strong Skill and Network do not prove sufficiency, but with feedback identifying weak delivery an Output route may now offer more value. Conversely, strong Output does not erase unresolved risks or justify more Output at any cost. Avoid assuming a high statistic always merits more investment or fitting unpublished marginal score weights.
+## 3. Decision procedure
 
-Consider Skill and Network both as possible enablers of performance/promotion and as ending outcomes. Their usefulness need not be justified solely through Output. Career advancement and continued survival deserve substantial attention because they preserve income and future opportunities. Health, Dignity, wealth and risk control also retain ending value when not urgent.
+1. Identify the supported need. Delivery/visibility may address an Output shortfall; suitable learning or mentorship a capability concern; communication/relationships a collaboration concern; process correction or risk reduction a risk concern. These are comparison categories, not fixed answers or guaranteed remedies.
+2. Filter unavailable/unaffordable/rule-conflicting choices, capped pure recovery without another benefit, disproportionate risks and unattainable payoffs. Compare feasible Energy combinations and Main directions, including alternatives to key projects or high-intensity work.
+3. Compare useful incremental benefit, evidence, durability, total/opportunity cost, exposure until recovery and payoff before review/ending. Counting positive labels is insufficient. Skill/Network can enable advancement and also have ending value independent of Output. Survival and advancement preserve income/opportunities; Health, Dignity, wealth and risk control still matter when not urgent.
+4. Accept a worthwhile temporary cost when reserves, workload and reachable remedies support it; do not reject any resource loss automatically. Strong Output does not erase risk, and high Skill/Network need not deserve further investment when delivery is the evidenced shortfall. Compare work/recovery loops against alternatives.
 
-Accept worthwhile costs when credible benefits, workload, reserve and remedy timing support them. Do not reject a productive option simply because some resource falls; do not accept it merely because a gain is visible. Compare recovery-plus-production with alternatives by total cost and benefit. A direct current burden cannot be justified by promising an unavailable remedy.
+## 4. Edge cases and limits
 
-## Protect and verify gains
+Credible completion threats take precedence; coordinate with scoped performance correction rather than ignoring Health for a last-chance sprint. A direct burden cannot be justified by an unavailable remedy. During stories consider delivery, rework, realistic commitments and supported downstream consequences. Distinguish extra commitments from normal-hours replacement/resourced work. Use offered actions only; do not invent negotiation or support.
 
-During stories, assess delivery, rework, realistic commitments and supported downstream consequences. Work performed within normal hours or replacing another task differs from extra evening work. Use only offered choices; do not invent an extra negotiation, resource or action.
+Follow shared endgame planning: preserve remaining opportunities at 43–45, then discount benefits that cannot arrive before ending. At 48 more Output needs a supported remaining contribution; compare immediate ending benefits and risk, not automatic Health maximisation. Later actions cannot change an issued review. No hidden thresholds, score weights, caps, decay or monthly Health penalties are assumed.
 
-Retain one expected benefit for a consequential choice and use review-and-learn to check execution, immediate change and later persistence. Intended work is not accumulated Output. If gains repeatedly fail to materialise, lower confidence and compare alternatives rather than repeating by habit or switching randomly. Do not infer hidden caps, decay or automatic monthly Health penalties.
+## 5. Verification and updates
 
-## Shorten the payoff horizon
+Retain one expected benefit and check official execution, immediate change and later durability through review-and-learn. Effort is not accumulated Output. If repetitions yield less useful observed gain, lower confidence and compare alternatives without inventing saturation, switching randomly or sacrificing survival to investigate.
 
-Apply the shared Months 43–48 endgame policy: preserve remaining advancement opportunities and reserves, then prefer achievable near-term benefits. At Month 48, compare immediate offered ending benefits; more Output matters only through a supported remaining contribution. Do not neglect risk control, automatically maximise Health, or expect later actions to change an issued review.
+## 6. Exit or transfer
 
-Keep the recommendation to the route, decisive trade-off and next useful checkpoint. Reuse it until evidence changes; ordinary turns do not need a fresh full comparison.
+Return the route, decisive trade-off and next useful checkpoint to the joint plan. Reuse it until material evidence changes; yield to credible failure threats. Ordinary turns do not require a fresh full comparison or repeated explanation. Stop at the ending.

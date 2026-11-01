@@ -1,30 +1,33 @@
 ---
 name: recover-performance
-description: Revise a performance plan after weak reviews or capability warnings, prepare before assessments, and de-escalate recovery when later evidence supports returning attention to growth and ending value.
+description: Use after weak grades, capability/dismissal warnings or a failing corrective plan; diagnose the concern, select feasible correction and reassess or exit after stronger feedback or promotion.
 ---
 
 # Recover Performance
 
-## Conditional recovery within P2; credible dismissal risk enters P1
+## 1. When to use
 
-Follow the shared contract in plan-growth-and-promotion. Poor performance is a conditional employment risk, not a permanent Output sprint. Credible dismissal risk enters P1 alongside other completion threats; compare urgency and remedies. Otherwise recovery serves P2 advancement and performance.
+Activate after weak grades, explicit capability/dismissal warnings or a failing corrective plan. Reassess after B or better, promotion or confirmed improvement. Poor performance is a conditional risk, not a permanent Output sprint: recovery serves P2; credible dismissal enters P1 alongside other completion threats.
 
-## Activate and diagnose
+## 2. Required observations and evidence
 
-After a weak grade, explicit capability warning or renewed evidence that correction is failing, retain the grade, stated concerns and next assessment opportunity. Reassuring tone does not cancel an actual weak grade. Distinguish Output, capability, collaboration and other supported concerns; do not infer a hidden dismissal counter or claim Output alone caused the grade.
+Retain grade, exact concern and likely scope; current resources, warnings and phase; previous corrective measure, actual progress and next review/feedback opportunity. Reassuring tone does not cancel a weak grade, and Output is not automatically its cause. Do not infer a dismissal counter.
 
-Name the failed expectation and one change in action mix, timing, delivery or preservation of gains. Use drive-sustained-output for alternatives and review-and-learn for evidence. Retain beneficial actions; repeating a rationale without changing or validating the plan is not recovery.
+## 3. Decision procedure
 
-## Prepare before the review
+1. Preserve the reported problem and failed expectation. Distinguish delivery, capability, collaboration and risk concerns from unsupported hypotheses.
+2. Compare available measures: delivery/visibility, learning/mentorship, communication/relationships, or process/risk correction as appropriate. These are general categories, not fixed mappings or guarantees.
+3. Choose a feasible change in action mix, timing, delivery or preservation of gains and set a meaningful checkpoint. Keep a useful existing action when evidence supports it; changing its rationale alone is not correction.
+4. Begin at the next legal opportunity and prepare before the public six-month review. Verify whether the grade has already been issued; later actions cannot repair it retroactively. Retain achievable promotion opportunities without assuming a formula.
 
-Start at the next legal opportunity and plan ahead of the public six-month cadence. Confirm the actual phase and whether feedback has already been issued: later quarterly actions cannot change that grade. Preserve upcoming promotion opportunities without assuming a formula or guaranteed result.
+## 4. Edge cases and limits
 
-Compare employment needs against the dynamic Health reserve, Dignity trajectory, workload and realistic remedies in manage-risk-and-energy. A last-chance warning does not justify dying first; a healthy reserve does not by itself require more recovery. Choose a feasible improvement plan and a meaningful feedback or quarterly checkpoint, not an indefinite high-cost sprint.
+Compare dismissal with Health, Dignity, workload and other threats by urgency, severity and remaining remedies; no category automatically wins. A last-chance review does not justify dying first, nor does a healthy reserve automatically need more recovery. Use dynamic reserves, not a fixed band. In the endgame apply the shared payoff policy without overruling P0/P1.
 
-## Reassess and exit recovery
+## 5. Verification and updates
 
-After B or better, promotion, or confirmed improvement in the diagnosed concern, reassess whether active recovery remains necessary. Distinguish provisional progress from a satisfactory assessment. A single favourable action does not establish sustained recovery, and promotion does not automatically clear an unrelated warning; equally, do not require perpetual aggressive recovery after evidence supports improvement.
+At the checkpoint compare official feedback and sustained progress with the original concern. Distinguish provisional action gains from a satisfactory assessment. Diagnose a failed correction before changing course; one favourable spike is not recovery.
 
-De-escalate the resolved concern and return attention to advancement and broader ending value when supported. Retain only specific unresolved warnings with a checkpoint; do not let an old weak grade indefinitely dominate new evidence. Reopen recovery if later feedback worsens. In the endgame, follow the shared horizon policy while preserving P0/P1 and acknowledging any review already completed.
+## 6. Exit or transfer
 
-Store only the concern, changed tactic, observed progress and next checkpoint in the shared summary. Ordinary turns do not repeat the full diagnosis.
+After stronger grade, promotion or confirmed relevant improvement, reassess rather than prolong aggressive recovery automatically. End/de-escalate a genuinely resolved concern and return to advancement or ending value. Promotion does not clear unrelated warnings; retain only specific unresolved concerns and checkpoints. An old C must not dominate indefinitely. Reopen after relevant renewed deterioration. Store the concern, changed tactic, actual progress and next checkpoint in the shared summary, not a repeated full diagnosis. Stop at the official ending.

@@ -1,70 +1,51 @@
 ---
 name: manage-risk-and-energy
-description: Choose legal story and Energy actions, plan a dynamic Health reserve, assess workload and Dignity separately, and respond consistently to credible survival threats.
+description: Use for each story or quarterly Energy choice, after significant losses or risk warnings, and when recovery opportunities change; choose feasible actions and manage Health, Dignity and unresolved risks.
 ---
 
 # Manage Risk and Energy
 
-Follow observe → decide → take_action in the existing session and the shared priority contract in plan-growth-and-promotion. P0 feasibility always applies. P1 protects against credible threats to completion; otherwise execute the current score-aware career plan. Do not replace productive planning with routine maximum recovery.
+## 1. When to use
 
-## Dynamic Health reserve; separate Dignity planning
+Use for story/Energy choices, meaningful losses, official risk warnings or changed recovery opportunities. Follow the shared P0–P4 contract: legality first, credible completion threats before optional gains, otherwise the current score-aware plan. Urgent risk must affect the selected action, not merely its explanation.
 
-There is no fixed team operating band or numerical safety threshold. Before accepting costs, consider current Health, recent changes, repeated losses and recovery history, workload and commitments, likely decisions and time until the next legal recovery, credible physical or psychological strain, alternatives that reduce or postpone commitments, and competing career or survival needs.
+## 2. Required observations and evidence
 
-Publicly, a month has up to three story events and recovery normally belongs to quarterly Energy allocation. Use that cadence and the actual phase to estimate the exposure before the next remedy, not a guaranteed event count or a hidden loss formula. A long interval, repeated losses or added commitments can justify more reserve even without a medical warning. Recent recovery is not proof that the remaining reserve is adequate. A short, realistically reachable recovery interval can support a worthwhile temporary cost. Reassess after meaningful changes rather than selecting a fixed reserve for the whole run.
+Read current phase, available actions/effects/costs and Energy; Health, Dignity, recent losses/recoveries, workload and commitments; warnings and unresolved remediation; current career need and time until a legal remedy. A month normally has up to three stories, not a guaranteed count. Evaluate plausible exposure, not a hidden loss formula.
 
-Health and Dignity both have published ranges of 0–10 but require different reasoning. Health reaching zero is a published failure direction. Dignity needs attention to persistence, deterioration, organisational standing and official warnings; do not apply the Health depletion estimate or an invented low-value duration threshold to it. High Dignity cannot compensate for a Health crisis, or vice versa. Neither must routinely be maximised; keep incidental gains and never lower a statistic merely to fit a target.
+Health and Dignity each have a published 0–10 range. Health reaching zero is a published failure direction. Assess Dignity through persistence, deterioration, standing and feedback, not a Health depletion calculation or invented duration threshold. High Health cannot cancel low-Dignity risk or vice versa. Other supported threats include dismissal, trust, isolation, financial distress and inadequate capability.
 
-## Costs: published effects versus plausible story burdens
+## 3. Decision procedure
 
-High-intensity work publicly raises Output while reducing Health and Dignity; Skill learning raises Skill while reducing Health; Health recovery raises Health. Use current menu effects for other actions and any numerical costs actually disclosed. Do not assume a quarterly choice automatically deducts Health in every subsequent month. Separate its confirmed immediate change from monthly settlement, intervening stories and delayed feedback through review-and-learn.
+**Health:** evaluate useful marginal recovery before choosing it. At Health=10, exclude pure Health recovery unless an independently supported additional benefit exists; likewise for pure Dignity recovery at its public cap. Below the cap, bound useful gain by headroom and any explicitly declared amount; do not invent an amount. Compare loss volatility, repeated losses, recovery history, current commitments, credible strain, remaining decisions/phases, adequacy of reserve and competing growth/risk opportunities. High Health alone does not justify refilling. Credible exposure can justify protection without a medical warning; no fixed operating band applies. Reassess each recovery and stop when reserve is adequate, not only at the maximum. Keep incidental gains; never cause needless harm to fit a target.
 
-For story choices, consider these **risk indicators, not guaranteed simulator effects**:
+**Energy:** public budget is 3; unused points do not carry over. High-intensity work, Skill learning and defuse legacy risk cost 2; Network maintenance, mental recovery, Health recovery and prepare report materials cost 1. The current menu and balance govern. Compare feasible ordered Energy combinations, including allowed repetitions, jointly with Main alternatives. Include all displayed benefits/adverse effects, useful cap headroom and action order. Prefer an equally effective, no-more-costly route with fewer supported harms unless another evidenced benefit justifies the trade-off. Select one useful affordable action. After every Energy take_action, confirm official success and call observe before selecting any further action; read its fresh phase, balance and options. A success-only response, planned arithmetic or stale numbers do not establish current state. Continue only while Energy remains open and another legal action has acceptable net value. Do not force spending or assume one action ends the phase. Stop Energy choices when Main begins; Main is optional and limited to one.
 
-- Extra work beyond existing commitments, including evenings, weekends or personal time.
-- Sustained learning replacing rest.
-- Repeated social obligations, lengthy networking, late-night client entertainment or long work-related travel.
-- Additional project or leadership responsibility without reducing other work.
-- Taking over another person's workload.
-- Strenuous activity while physically unwell, or continued work despite exhaustion or burnout.
-- Meetings, preparation and coordination that compound an already demanding schedule.
+**Risk:** retain warning direction, new/persistent/worsening status, confirmed remediation versus uncertainty and next intervention. Treat each unresolved credible completion threat in the current joint Energy/Main decision. At an available intervention opportunity, choose supported mitigation unless an evidence-based comparison identifies a more urgent competing completion threat or explains why the offered mitigation is unsuitable. If deferring, retain the reason and concrete next legal opportunity; do not justify delay with an imagined later remedy. Mere acknowledgement, generic professionalism, Health recovery, promotion or friendly feedback does not resolve a separate risk issue. Require relevant confirmation before closure; selecting mitigation alone is not confirmation. Respond proportionately to credibility, severity and timing: a mild warning alone need not force mitigation and no threat category always wins. Do not promise a numerical Risk Control gain, infer a hidden counter or choose remediation from an old ending score. Reassess after confirmed improvement.
 
-Distinguish extra commitments from work within normal hours, tasks that replace existing work, and adequately resourced or delegated work. Do not penalise all learning, leadership or social activity merely by category. Compare duration, intensity, fatigue, reduced rest, professional value and actual support; do not invent exact Health losses or a guaranteed safe alternative.
+## 4. Edge cases and limits
 
-### Generic reasoning examples
+High-intensity work publicly raises Output and reduces Health/Dignity; Skill learning raises Skill and reduces Health; Health recovery raises Health. Use all current declared effects, including publicly returned risk-effect fields such as HiddenRisk; these inform choices without revealing hidden totals or formulas. Do not infer automatic Health penalties every later month.
 
-A. An optional qualification requires weeks of evening and weekend study. Compare the additional burden and long-term Skill value with present reserves and recovery opportunities; postponement may be sensible, but is not universally preferred.
+Story burden indicators include extra work, evenings/weekends, learning replacing rest, repeated or lengthy social obligations, late entertainment/travel, extra project/leadership duties without relief, taking another person's work, exertion while unwell/exhausted, and cumulative meetings/preparation/coordination. They are **indicators, not guaranteed simulator effects**. Distinguish tasks within normal hours, replacement work, adequate staffing and delegation. Compare duration, intensity, fatigue, lost rest and professional value; do not penalise all learning or social activity equally.
 
-B. A short learning activity occurs during working hours and replaces another task. Do not infer an extra Health cost merely because Skill may improve.
+Generic examples:
 
-C. Several additional social invitations differ in duration, travel and lost rest. Compare likely professional benefit and current fatigue; they do not all have the same cost.
+- **A:** Weeks of optional evening/weekend qualification study add plausible burden. Compare Skill payoff with reserve and recovery; postponement is not always best.
+- **B:** Short learning during work hours replacing a task does not imply extra Health cost merely because Skill improves.
+- **C:** Additional social invitations differ in duration, travel, fatigue and lost rest; weigh their professional benefit separately.
+- **D:** Another project during critical delivery needs assessment of added duties and offered relief, delegation or staffing. Do not invent support or an unavailable negotiation.
+- **E:** Taking all a colleague's work differs from helping while they retain responsibility; compare sustainability and collaboration.
+- **F:** With little Health and no recovery offered, compare actual options' effort, immediate burden, prolonged commitments and avoidable risks. Prefer the best-supported feasible lower-risk route without guaranteeing its safety.
+- **G:** A worthwhile temporary cost can be accepted when reserve and a realistically reachable remedy support it.
+- **H:** Repeated losses with further stories before recovery justify reconsidering protection even without a medical warning.
 
-D. Another project is offered during critical delivery. Compare added responsibility with any offered reprioritisation, delegation or staffing. Do not assume support absent from the observation, or execute an unoffered negotiation.
+A story crisis may have no direct remedy. Identify the last legal recovery opportunity and reconsider earlier reserve planning without claiming an unplayed alternative would certainly save the run. Do not promise Energy recovery now. Compare current burdens and serious competing risks; if all options cost something, explain the supported P1 trade-off rather than choosing optional long-term growth without justification. Reassess at the next legal remedy if alive. Do not demand certainty of failure or assume every uncertainty has its worst effect.
 
-E. Helping a colleague may mean taking all their work or supporting them while they retain responsibility. Compare sustainability and collaboration value, not willingness to help alone.
+## 5. Verification and updates
 
-F. Health is low during a story with no recovery choice. Compare the offered actions' extra effort, physical burden, prolonged commitments and avoidable risk. Prefer the best-supported lower-risk route; no untested alternative is guaranteed safe.
+Confirm success, useful change, current phase and balance. Distinguish immediate effects, settlement, intervening stories and delayed outcomes. A work/recovery loop is not automatically better than another route; update the plan when benefits differ. Recent recovery does not prove ongoing adequacy.
 
-G. Health is adequate and the next quarterly remedy is close. A worthwhile temporary cost can be acceptable if that remedy remains realistically reachable after the cost.
+## 6. Exit or transfer
 
-H. Several significant Health losses have occurred since the last quarterly phase, with more stories before recovery. Adopt a more protective plan when supported, even without an explicit medical warning.
-
-These are workload comparisons, not event recognisers, choice-number rules or memorised outcomes.
-
-## Prevention and emergency response
-
-Plan reserves at the last legal recovery opportunity. If a crisis emerges during a story, identify that opportunity in the compact summary and consider whether the earlier plan should have allowed more reserve; this is not a failure to select a recovery action that was unavailable now. Do not claim that an unplayed earlier alternative would certainly have prevented failure.
-
-For the current decision, compare the actual options by plausible additional burden and serious competing risks. Do not promise an Energy action during a story. An urgent Health concern must affect the chosen action: optional long-term growth does not outrank P1. If every choice has costs, or another P1 threat conflicts, state the decisive supported trade-off rather than announcing a crisis and ignoring it. Observe the outcome and reconsider recovery at the next legal opportunity if still alive.
-
-Compare other supported threats including dismissal, major trust incidents, sustained low Dignity, isolation, financial distress and inadequate capability. Address warning content and unresolved commitments, not just a keyword. One reassuring message does not close unrelated problems. Avoid both waiting for certainty of failure and assuming the worst possible effect for every uncertainty.
-
-## Execute the actual quarterly budget
-
-Published quarterly Energy is 3 and unused points do not carry over. Costs: high-intensity work, Skill learning and defuse legacy risk cost 2; Network maintenance, mental recovery, Health recovery and prepare report materials cost 1. Current offered choices, declared effects and remaining balance govern each selection.
-
-Compare useful affordable combinations, including recovery plus growth and risk reduction. A work/recovery loop is not automatically better than another route. Observe and confirm after each action; update the plan if effects differ. Use remaining Energy when a useful, acceptably safe option exists. Do not reuse stale choice numbers across a phase change. One quarterly Main Action is separate; do not substitute it for an unavailable Energy action.
-
-Apply the shared endgame policy: at Month 45 plan reserve for the final three months; at 46–47 use actual story options; at 48 compare offered final actions across ending dimensions, public Health/Dignity headroom and unresolved risk. No automatic all-recovery rule. P0/P1 and actual review timing still govern.
-
-Write a short English note naming the actual choice and decisive evidence. Ordinary turns need not repeat this full checklist. Never present uncertain costs as published rules.
+End recovery when reserve is sufficient; de-escalate only risk concerns supported as improved. Continue useful Energy choices only in that phase, then transfer to Main planning. Apply the shared Month 45 reserve and 46–48 payoff rules; final actions compare cap headroom and risk, not automatic all-recovery. Stop at ending. Use concise ordinary notes and deeper analysis for material changes under the manifest, retaining necessary verification.
