@@ -1,4 +1,6 @@
-# Nanva Career Agent — V3.8 Two-Quarter Investment
+# Nanva Career Agent — Final Version
+
+**Strategy version: V3.8 Two-Quarter Investment.**
 
 Team **nanva** submits five English Skills for one JiuwenSwarm **0.2.4b3** agent. The agent should create useful results, build capability and collaboration, pursue advancement, and respond to concrete threats without making comfortable resource balances its everyday goal.
 
@@ -41,16 +43,16 @@ The ending report records Wealth 44, combined Health/Dignity 20, Skill 116, Netw
 From the official participation repository with the pinned environment configured:
 
 ```bash
-uv run python -m career_sim_runner play --submission example_preliminary_structure
+uv run python -m career_sim_runner play --submission solution
 ```
 
 This starts a real model-backed game and incurs API usage. Local play may omit the video. Final submission may not.
 
-Copy this directory to a fresh `solution/`, add the team's real English `presentation.mp4`, then run:
+This directory is the tracked `solution/` submission. Add the team's real English `presentation.mp4` here, then run from the repository root:
 
 ```bash
 uv run python -m career_sim_runner validate --submission solution
-zip -r nanva-v3.8.zip solution -x '*/.DS_Store' '*/__MACOSX/*'
+zip -r nanva-final.zip solution -x '*/.DS_Store' '*/__MACOSX/*'
 ```
 
 **The video is currently pending.** It must be at most ten minutes at original playback speed and answer, in order: Skill design reasoning; an earlier log finding and subsequent change; why scripts/references were or were not used; generality and robustness; and the relationship between the agent and its Skills. All submitted material must be English.

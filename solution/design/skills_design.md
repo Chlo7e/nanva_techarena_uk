@@ -1,4 +1,6 @@
-# Skills Design — V3.8
+# Skills Design — Final Version
+
+Strategy version: V3.8 Two-Quarter Investment.
 
 ## Objective and organisation
 

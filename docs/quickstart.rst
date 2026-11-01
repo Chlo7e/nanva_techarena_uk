@@ -106,9 +106,9 @@ setup creates.
 4. Run and inspect a game
 -------------------------
 
-Copy ``example_submission_structure/`` to ``solution/`` at the repository
-root, then play one game with that directory. ``solution/`` is the working
-copy. It is not part of the clone.
+This team repository includes the selected final strategy in ``solution/``.
+Use that directory directly to play a game. ``example_submission_structure/``
+is the generic template and should not replace the team's final files.
 
 .. code-block:: bash
 

@@ -45,14 +45,13 @@ Additional supporting files may be included inside a Skill directory where
 they are required by that Skill, but they do not replace any required item
 above.
 
-The repository contains ``example_submission_structure/`` with this same
-layout. That directory is a starting copy, not the submission itself. Copy it
-to ``solution/`` at the repository root, then replace the sample text with
-the team's own English deliverables and replace ``presentation.mp4`` with the
-team's video. ``solution/`` is the working directory used by ``make play`` and
-by the validation command below. It is not part of the cloned repository.
-When the files are ready, package a ZIP whose top-level directory is that
-filled-in ``solution/``.
+This team repository includes its Final Version in the tracked ``solution/``
+directory. It contains the selected V3.8 strategy and written documents; the
+team's real English ``presentation.mp4`` is still to be added. The separate
+``example_submission_structure/`` remains a generic template, not the team's
+submission. Use ``solution/`` for ``make play`` and validation. Once the video
+is added and validation passes, package a ZIP with that single top-level
+``solution/`` directory.
 
 Required contents
 -----------------

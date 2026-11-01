@@ -1,4 +1,6 @@
-# Decision Report — V3.8
+# Decision Report — Final Version
+
+Strategy version: V3.8 Two-Quarter Investment.
 
 ## What we wanted the agent to become
 

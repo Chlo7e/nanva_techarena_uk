@@ -1,10 +1,10 @@
-# Nanva — TechArena Career Survival Agent
+# Nanva Career Agent — Final Version
 
 Nanva is a single-agent career strategy built from five coordinated English Skills for JiuwenSwarm **0.2.4b3**. The agent aims to create useful work, develop capability and collaboration, pursue advancement, respond to evidenced danger, and finish the 48-month simulation with useful remaining resources.
 
-## Current candidate: V3.8
+## Final Version — evaluated V3.8
 
-The selected candidate is **V3.8 Two-Quarter Investment**, in [`example_preliminary_structure/`](example_preliminary_structure/README.md). The directory keeps its historical repository name; it contains the current team's strategy, not the generic example. Its `manifest.json` and all five `SKILL.md` files are byte-identical to the V3.8 candidate evaluated in run `20261101T215432Z`.
+The **Final Version** is in [`solution/`](solution/README.md), ready for the remaining presentation video. It is the selected **V3.8 Two-Quarter Investment** strategy. The directory name matches the required top-level folder in the submission ZIP. Its `manifest.json` and all five `SKILL.md` files are byte-identical to the V3.8 candidate evaluated in run `20261101T215432Z`.
 
 V3.8 completed 48 months at **L5**, with **71.17** game points. Its game and token components contribute **64.15** points under the automated-score weights, before document quality. These are results from one local run, not an official three-run average.
 
@@ -12,13 +12,33 @@ The strategy starts ordinary two-quarter windows at **3 Energy for delivery, 2 f
 
 | Skill | Responsibility |
 | --- | --- |
-| [plan-growth-and-promotion](example_preliminary_structure/skills/plan-growth-and-promotion/SKILL.md) | Shared priorities, feasible investment windows, advancement and remaining opportunities |
-| [manage-risk-and-energy](example_preliminary_structure/skills/manage-risk-and-energy/SKILL.md) | Legal resource execution, risk triggers and exit, separate recovery policies |
-| [drive-sustained-output](example_preliminary_structure/skills/drive-sustained-output/SKILL.md) | Useful contribution and delivery, learning and collaboration trade-offs |
-| [recover-performance](example_preliminary_structure/skills/recover-performance/SKILL.md) | Diagnose weak feedback and revise ineffective corrective plans |
-| [review-and-learn](example_preliminary_structure/skills/review-and-learn/SKILL.md) | Verify actual effects and retain one compact current-run summary |
+| [plan-growth-and-promotion](solution/skills/plan-growth-and-promotion/SKILL.md) | Shared priorities, feasible investment windows, advancement and remaining opportunities |
+| [manage-risk-and-energy](solution/skills/manage-risk-and-energy/SKILL.md) | Legal resource execution, risk triggers and exit, separate recovery policies |
+| [drive-sustained-output](solution/skills/drive-sustained-output/SKILL.md) | Useful contribution and delivery, learning and collaboration trade-offs |
+| [recover-performance](solution/skills/recover-performance/SKILL.md) | Diagnose weak feedback and revise ineffective corrective plans |
+| [review-and-learn](solution/skills/review-and-learn/SKILL.md) | Verify actual effects and retain one compact current-run summary |
 
 All five complete bodies must load before `new_game`. They guide one agent; they are not separate agents.
+
+## Document architecture
+
+```text
+solution/
+├── manifest.json
+├── README.md
+├── design/
+│   ├── skills_design.md
+│   └── decision_report.md
+├── skills/
+│   ├── plan-growth-and-promotion/SKILL.md
+│   ├── manage-risk-and-energy/SKILL.md
+│   ├── drive-sustained-output/SKILL.md
+│   ├── recover-performance/SKILL.md
+│   └── review-and-learn/SKILL.md
+└── presentation.mp4                    # Pending: team's English video
+```
+
+`manifest.json` defines startup and shared instructions. `skills/` contains the five decision procedures. `design/` explains the architecture, development evidence and trade-offs. The README is the entry point for reviewers.
 
 ## Recorded local results
 
@@ -37,16 +57,15 @@ Raw events and transcripts are retained locally. The earlier V3.1 files remain a
 
 **Status: code and written documents prepared; the team's English `presentation.mp4` is still pending.** The package is not ready for final upload until the real video is added and full validation passes. Do not use the empty video in `example_submission_structure/`.
 
-Start from a fresh `solution/` directory, copy the selected candidate, then add the team's video:
+The tracked `solution/` directory already contains the final strategy and written documents. Add the team's video, validate, then package it:
 
 ```bash
-cp -R example_preliminary_structure solution
 cp /path/to/your/presentation.mp4 solution/presentation.mp4
 uv run python -m career_sim_runner validate --submission solution
-zip -r nanva-v3.8.zip solution -x '*/.DS_Store' '*/__MACOSX/*'
+zip -r nanva-final.zip solution -x '*/.DS_Store' '*/__MACOSX/*'
 ```
 
-The ZIP must contain one top-level `solution/` directory. Include its manifest, README, both design documents, five Skills and the real English video of at most ten minutes. Keep experiment records, machine configuration and local launchers outside the ZIP. See the [candidate README](example_preliminary_structure/README.md) for video topics and local-play instructions.
+The ZIP must contain one top-level `solution/` directory. Include its manifest, README, both design documents, five Skills and the real English video of at most ten minutes. Keep experiment records, machine configuration and local launchers outside the ZIP. See the [Final Version README](solution/README.md) for video topics and local-play instructions.
 
 ## Official resources
 
@@ -55,4 +74,4 @@ The ZIP must contain one top-level `solution/` directory. Include its manifest, 
 - [Environment setup](https://techarena-career-sim.readthedocs.io/en/latest/quickstart.html)
 - [Competition website](https://techarena-uk.hydro.ac/)
 
-This repository also retains the official participant runner and generic submission template. The selected strategy is the V3.8 directory linked above.
+This repository also retains the official participant runner and generic submission template. The final strategy is in `solution/`; the generic template is not the team's submission.
