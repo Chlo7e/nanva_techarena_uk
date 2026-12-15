@@ -1,60 +1,43 @@
-# Nanva Career Agent — Final Version
+# Agent policy for the 48-month simulation
 
-**Strategy version: V3.8 Two-Quarter Investment.**
+The [manifest](manifest.json) sets shared priorities for a single JiuwenSwarm 0.2.4b3 agent. Five natural-language skills guide its decisions. Before starting a game, the agent requests each skill in full and checks that all five responses arrived.
 
-Team **nanva** submits five English Skills for one JiuwenSwarm **0.2.4b3** agent. The agent should create useful results, build capability and collaboration, pursue advancement, and respond to concrete threats without making comfortable resource balances its everyday goal.
-
-The manifest and five Skill bodies in this candidate are unchanged from the evaluated V3.8 runtime. This README and the two design documents were updated after the run to explain the final design and record observed results.
-
-## How the Skills work together
-
-| Skill | Owned decision |
+| Skill | Decision it supports |
 | --- | --- |
-| plan-growth-and-promotion | Shared P0–P4 priorities, investment windows, advancement and endgame timing |
-| manage-risk-and-energy | Risk escalation and exit, Health/Dignity policy, actual costs and legal execution |
-| drive-sustained-output | Compare useful contribution, learning and collaboration against costs and timing |
-| recover-performance | Diagnose weak feedback and change a failing corrective approach |
-| review-and-learn | Confirm effects, preserve unresolved concerns and update one compact summary |
+| [Planning](skills/plan-growth-and-promotion/SKILL.md) | Which actions need a place in this quarter or the next? |
+| [Risk and energy](skills/manage-risk-and-energy/SKILL.md) | Which warnings need action now, and what can the agent afford? |
+| [Sustained output](skills/drive-sustained-output/SKILL.md) | How does immediate project work compare with learning or collaboration? |
+| [Performance recovery](skills/recover-performance/SKILL.md) | What should change when a previous intervention fails? |
+| [Review and learning](skills/review-and-learn/SKILL.md) | Which predicted effects actually occurred, and which problems remain open? |
 
-Before `new_game`, the agent must call `skill_tool` for all five names and receive each full body. Descriptions do not count. Missing, failed, stale or incomplete returns block startup. Loaded content is reused; only missing content is reloaded after context loss.
+## A planning example
 
-## Decision approach
+Suppose the agent has one energy unit left this quarter and expects a useful learning action to cost two. It cannot carry the spare unit into the next quarter. It can use the remaining unit for a feasible current action and reserve two units together next quarter. If a story event already delivers the required benefit, the next observation can justify reallocating that reservation.
 
-P0 enforces official rules and available actions. P1 handles evidenced threats and its explicit warning triggers. Ordinary advancement then uses consecutive two-quarter windows with an adjustable starting allocation of **3E delivery / 2E learning / 1E network**. Each quarter still has its own 3E budget; Energy cannot carry over. A small Output advantage must not repeatedly erase useful supporting investment.
+The policy starts each ordinary two-quarter window with three units for delivery, two for learning and one for networking. This is a planning preference. The actions the simulator offers, urgent risks and the remaining time can all change the allocation.
 
-Only actual, relevant current-window gains can cover an unspent supporting need. Main and story actions have no invented Energy price. Count each benefit once; praise, high totals and future promises are not coverage. Keep an uncovered 2E action affordable in a real quarter, and revise infeasible allocations rather than creating catch-up debt.
+## Feedback and recovery
 
-Quarter 1 includes one 2E Skill learning action, subject to P0/P1 and affordability. The remaining 1E prefers useful delivery before networking; this narrow exception does not become a recurring bundle. Confirmed execution completes the learning slot even if its gain is zero.
+After an energy action, the agent checks whether it succeeded, requests a fresh observation and updates the remaining budget. It tracks costs separately from confirmed gains. A failed investment still consumes energy.
 
-Health and Dignity are assessed separately. In Months 1–42, routine recovery stops at 7, but recovery below 7 is not automatic and justified protection can exceed it. This is a team spending filter, not an official safety threshold. Months 43–48 reserve capacity to finish both resources at 10 when feasible: plan both budgets at Month 45 and close actual gaps at Month 48. Urgent danger still takes precedence. Never buy pure recovery at the public maximum, and retain useful components of compound actions when another component overflows.
+The agent records unresolved warnings in a short summary that it replaces after each update. It reduces the priority of a risk only after a relevant intervention and fresh evidence of improvement. During the final two quarters it plans separately for health and dignity, since one final budget may be too small to restore both.
 
-Persistent or severe risk warnings trigger targeted follow-through. Improvement requires executed mitigation and later relevant feedback; generic praise cannot clear trust risk or erase confirmed incidents. After every Energy action, confirm success and observe before selecting another action. Later actions cannot improve an already issued career review.
+## Implementation and evidence
 
-The Skills use official tools and current-session evidence. No custom scripts, external reference files or event-answer tables are required. The manifest preserves concise action notes, progressive context and one replaced summary, while allowing necessary verification and critical history to exceed soft length targets.
+The policy uses the competition tools and the current session's observations. Its decision logic is in the manifest and skill files. The simulator and participant runner are separate components.
 
-## Observed local result
+- [Design of the five skills](design/skills_design.md)
+- [Decision report](design/decision_report.md)
+- [Local results and limitations](../evaluation/README.md)
 
-Run **20261101T215432Z** completed **48 months** at **L5**, with a game score of **71.17**. It used **57,470,364 total tokens**, or **1,197,299.25 per survived month**, giving token efficiency **72.10803/100** under the published rule. Game and token components contribute **64.146803/100** before document quality. All five complete Skill returns were verified before `new_game`.
+The evaluated V3.8 runtime consists of the manifest and the five skill files. The explanatory documents were edited after evaluation. The archive omits the competition video and raw logs.
 
-The ending report records Wealth 44, combined Health/Dignity 20, Skill 116, Network 46 and a Risk Control contribution of 8/10. Original V3.1's recorded comparison run scored 68.95 at L6 and used fewer tokens. V3.8's higher game result therefore does not imply better promotion or token efficiency. These are individual local runs, not official three-run averages or proof of a generally optimal policy.
+## Local play
 
-## Run and package
-
-From the official participation repository with the pinned environment configured:
+With the [competition environment](../docs/quickstart.rst) configured and authorised API access, run the following command from the repository root. It uses a live model and can incur charges.
 
 ```bash
 uv run python -m career_sim_runner play --submission solution
 ```
 
-This starts a real model-backed game and incurs API usage. Local play may omit the video. Final submission may not.
-
-This directory is the tracked `solution/` submission. Add the team's real English `presentation.mp4` here, then run from the repository root:
-
-```bash
-uv run python -m career_sim_runner validate --submission solution
-zip -r nanva-final.zip solution -x '*/.DS_Store' '*/__MACOSX/*'
-```
-
-**The video is currently pending.** It must be at most ten minutes at original playback speed and answer, in order: Skill design reasoning; an earlier log finding and subsequent change; why scripts/references were or were not used; generality and robustness; and the relationship between the agent and its Skills. All submitted material must be English.
-
-The ZIP contains one top-level `solution/` with `manifest.json`, `README.md`, `presentation.mp4`, both `design/` documents and all five Skill directories. Do not include raw run logs, databases, credentials or local parallel-run launchers. The official submission requirements remain authoritative.
+Local play does not require a video. The competition packaging validator separately checks for a presentation, so it is not a test of whether this archive can be inspected offline.

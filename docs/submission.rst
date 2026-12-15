@@ -45,13 +45,13 @@ Additional supporting files may be included inside a Skill directory where
 they are required by that Skill, but they do not replace any required item
 above.
 
-This team repository includes its Final Version in the tracked ``solution/``
-directory. It contains the selected V3.8 strategy and written documents; the
-team's real English ``presentation.mp4`` is still to be added. The separate
-``example_submission_structure/`` remains a generic template, not the team's
-submission. Use ``solution/`` for ``make play`` and validation. Once the video
-is added and validation passes, package a ZIP with that single top-level
-``solution/`` directory.
+.. note::
+
+   This page records the 2026 competition requirements. The public
+   repository contains the V3.8 policy and design notes under ``solution/``.
+   It omits the team's presentation. The separate
+   ``example_submission_structure/`` directory is the organiser's template.
+   Its empty video is a placeholder.
 
 Required contents
 -----------------

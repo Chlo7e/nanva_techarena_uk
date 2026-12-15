@@ -1,4 +1,4 @@
-# Decision Report — Final Version
+# Decision report for the V3.8 policy
 
 Strategy version: V3.8 Two-Quarter Investment.
 
@@ -32,18 +32,20 @@ The once-only first-quarter learning slot remains a bounded team choice. Its val
 
 ## Observed results and their limits
 
+The [evaluation notes](../../evaluation/README.md) trace the earlier prototypes and give the contribution of each score component.
+
 The selected V3.8 run is `20261101T215432Z`. It completed all 48 months, reached L5 and returned a quantitative score of 71.17. The report records Wealth 44, combined Health/Dignity 20, Skill 116, Network 46 and Risk Control contributing 8/10. Startup events verify all five complete Skill bodies before `new_game`.
 
 | Recorded local run | Level | Game score | Total tokens | Token efficiency / 100 | Game + token contribution |
 | --- | --- | ---: | ---: | ---: | ---: |
-| Original V3.1 — 20261101T155132Z | L6 | 68.95 | 52,752,831 | 76.04 | 62.76 |
+| V3.1 — 20261101T155132Z | L6 | 68.95 | 52,752,831 | 76.04 | 62.76 |
 | V3.8 — 20261101T215432Z | L5 | 71.17 | 57,470,364 | 72.11 | 64.15 |
 
 The last column applies the published 80% game and 10% token weights and excludes document quality. V3.8's total tokens divided by 48 gives 1,197,299.25 tokens per month; its token efficiency is 72.10803. Its unrounded game-plus-token contribution is 64.146803. The report's `competition_partial_score` is not the game input for that calculation.
 
 The V3.8 run scored higher overall despite a lower final level and worse token efficiency than the recorded V3.1 run. That supports selecting this completed candidate for submission, not claiming better promotion, lower cost, reliable survival or a causal benefit from one particular rule. These are individual local runs. Official evaluation uses three-run averages, and document quality and any expert review remain separate.
 
-The release preserves the evaluated manifest and all five Skill bodies exactly. Documentation was revised after the run to describe the final design and observed result. The separate book-derived branch and local parallel-run isolation tooling are not part of these Skills.
+The release preserves the evaluated manifest and all five Skill bodies exactly. Documentation was revised after the run to describe the final design and observed result. The repository records the [SHA-256 digest of each runtime file](../../evaluation/v3.8/runtime_sha256.json).
 
 ## Generality, limitations and the agent–Skill relationship
 
@@ -54,7 +56,3 @@ Robustness remains limited by interpretation. The model can overestimate a benef
 We think of the agent as a player and the Skills as its coach. Skills give it a game plan, division of responsibilities, situational checks and a way to learn from feedback. The player still has to interpret the situation and execute. A coach that gives only prohibitions can produce hesitation; one that gives only ambition does not resolve resource conflicts. Good Skills make the intended behaviour concrete while leaving room for evidence-based adaptation. They are guidance, not a runtime guarantee or a substitute for measured results.
 
 No custom scripts or external reference files are included because these decisions rely on the current official observation and menu. A fixed answer table would not solve the generalisation problem. The five Skills and manifest provide the necessary procedures directly, with one current-run summary rather than a growing external knowledge store.
-
-## Submission status
-
-The code and written documents are prepared. The team's real English `presentation.mp4` is still pending and must be added before final validation and ZIP submission. Its absence is a packaging blocker, not a missing requirement that the organisers will supply.

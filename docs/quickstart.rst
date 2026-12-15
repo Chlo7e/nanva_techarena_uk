@@ -1,11 +1,11 @@
 Quickstart
 ==========
 
-This page is the supported local development workflow, in order: obtain the
-competition API key, install the participation repository, configure the
-local environment, run and inspect a game, and validate a submission before
-packaging it. Manual command line testing and the list of run artifacts are
-included at the end as reference.
+This page records the environment used during Tech Arena UK 2026.
+The organisers limited the original API keys to competition week.
+You can inspect the policy, run summaries and hashes offline. Live play
+requires authorised model access and can incur charges. The final archive
+validator expects a presentation file that is absent from this public copy.
 
 Simulation overview
 -------------------
@@ -42,9 +42,9 @@ preliminary design documents required for verification.
 2. Install the participation repository
 ---------------------------------------
 
-Clone the official participation repository from `GitHub
-<https://github.com/RAI-Internal/techarena-career-sim>`_ and install its
-dependencies:
+Run the following command from the root of this team repository. It
+includes the policy in ``solution/`` alongside the original
+`competition runner <https://github.com/RAI-Internal/techarena-career-sim>`_.
 
 .. code-block:: bash
 
@@ -106,7 +106,7 @@ setup creates.
 4. Run and inspect a game
 -------------------------
 
-This team repository includes the selected final strategy in ``solution/``.
+This team repository includes the V3.8 strategy in ``solution/``.
 Use that directory directly to play a game. ``example_submission_structure/``
 is the generic template and should not replace the team's final files.
 
@@ -114,9 +114,8 @@ is the generic template and should not replace the team's final files.
 
    make play
 
-``presentation.mp4`` is not required for this local run. You can play before
-the video is recorded. The final ZIP still requires that file, and the
-validation command below reports it when it is missing.
+``presentation.mp4`` is optional for local play. The competition ZIP
+required the video, and the packaging validator reports its absence.
 
 Read the score from the latest completed run:
 
